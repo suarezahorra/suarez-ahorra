@@ -72,3 +72,20 @@ Correcciones de revisión contra la guía del 09 al 21/11/2026:
 - FAVA Préstamos: 2926-501399 y 2926-404152.
 - Pural: ficha completa con aniversario, sorteo de 3 órdenes de compra, 10% en efectivo mencionando Suárez Ahorra, 15% de descuento y envío gratis desde $10.000.
 - Se adaptaron las fichas para que cada teléfono FAVA sea un enlace de llamada independiente.
+
+
+Actualización semanal 23 al 28 de noviembre de 2026:
+- Fecha del inicio actualizada a GUÍA SEMANAL · 23 AL 28 DE NOVIEMBRE 2026.
+- Agregadas 11 fichas: Punto Medio Polirrubro, Eneldo Mercado Natural, El Kaulier Carnicería, G-A Professional Hair, Estética GO de Guada Ortmann, Lic. Ivana Flores Kinesióloga, Tintorería Max, Sabrositos Distribuidor Oficial, Don Horno Pizzas y Empanadas, María Victoria Schamber Abogada y Gabriela Paiz Mandataria Nacional.
+- Se añadieron sus logos, recortados de las páginas PNG de la guía semanal, y se cargaron los beneficios publicados.
+- Se actualizaron beneficios de comercios existentes según la guía del 23 al 28 de noviembre.
+- Se corrigió la asignación de logos de María Modas e Íntima y el teléfono de Farmacia Coronel Suárez.
+
+Corrección de rubros (v4):
+- Se corrigió businesses.js para exponer los datos como window.BUSINESSES, que es la variable que consume app.js.
+- Esto restablece la carga de comercios, las categorías del inicio y los encabezados de rubro al entrar en cada categoría.
+
+Corrección GPS / dirección:
+- María Victoria Schamber Abogada: dirección corregida de 'Euskadi 562' a 'Euskadi 562'. El botón Cómo llegar utiliza este dato como destino.
+
+Corrección GPS V8: María Victoria Schamber Abogada, dirección 'Euzkadi 562' (con Z, como figura en el enlace de Google Maps), Coronel Suárez, Buenos Aires, Argentina. Se restaura app.js original de V6 para conservar el funcionamiento original de las fichas y logos.

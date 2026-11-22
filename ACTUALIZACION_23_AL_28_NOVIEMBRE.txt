@@ -1,0 +1,14 @@
+Suárez Ahorra — actualización semanal 23 al 28 de noviembre de 2026
+
+Se integraron los 11 logos originales enviados por el usuario y se enlazaron a sus fichas. Se conserva la base de 118 fichas y la fecha del Main 23–28/11/2026.
+
+GPS: la ubicación se solicita solo tras tocar “Usar mi ubicación”. Al conceder permiso, se incorpora como origen de las indicaciones de Google Maps. El mapa OpenStreetMap embebido es general y estático; no contiene marcadores individuales geocodificados.
+
+No publicado en GitHub. Probar en HTTPS antes de publicar.
+
+Corrección posterior:
+- Lic. Ivana Flores Kinesióloga se reubicó en el rubro Farmacias y Salud.
+
+Correcciones posteriores:
+- Moda Urbana: se quitó la promoción de miércoles y sábados con Visa/Mastercard; se conservó el beneficio de Elebar.
+- El Kaulier Carnicería: dirección corregida a Vollmer 875, Pueblo San José; teléfono corregido a 2926-495999.

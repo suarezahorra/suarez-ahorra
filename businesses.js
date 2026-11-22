@@ -7,8 +7,8 @@ window.BUSINESSES = [
     "phone": "",
     "offers": [
       "Miércoles y jueves: 10% de descuento con Cuenta DNI, sin tope.",
-      "Lunes, viernes y sábados: 25% de descuento en un pago Banco La Pampa; tope semanal $25.000.",
-      "3 cuotas sin interés con ELEBAR; martes 10% de reintegro y 3 cuotas con FAVA; envíos sin cargo."
+      "Lunes, viernes y sábados: 25% de descuento en un pago con Banco La Pampa (tope $25.000 de reintegro semanal).",
+      "3 cuotas sin interés con Tarjeta ELEBAR; martes 10% de reintegro y 3 cuotas sin interés con Tarjeta FAVA (tope $15.000). Envíos sin cargo."
     ]
   },
   {
@@ -18,9 +18,9 @@ window.BUSINESSES = [
     "address": "Av. San Martín esquina 12 de Octubre",
     "phone": "2926469313",
     "offers": [
-      "Queso Sardo $13.200/kg llevando media horma; cuartirolo $8.900/kg.",
-      "2 pizzas $11.800; pechugas 2 kg $22.000; milanesas 2 kg $18.000.",
-      "20% reintegro Cuenta DNI lunes a viernes; 25% Banco La Pampa lunes, miércoles, viernes y sábado."
+      "Queso Sardo $13.200/kg llevando media horma; cuartirolo $8.900/kg llevando media horma.",
+      "2 pizzas $11.800; pechugas 2 kg $22.000; milanesas 2 kg $17.800 y muchas ofertas más.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes; lunes, miércoles, viernes y sábados 25% de descuento en un pago Banco La Pampa (tope $25.000 semanal)."
     ]
   },
   {
@@ -30,9 +30,9 @@ window.BUSINESSES = [
     "address": "Alem 483",
     "phone": "2926430107",
     "offers": [
-      "Combo queso barra San Francisco + paleta especial Cabaña Argentina $7.000.",
-      "Queso Sardo $17.500; queso cremoso San Francisco o La Carreta $10.000.",
-      "20% reintegro Cuenta DNI lunes a viernes; todos los medios de pago."
+      "Combo: 250 g de queso barra San Francisco + 250 g de paleta especial Cabaña Argentina $7.000.",
+      "Queso Sardo $17.500; queso cremoso San Francisco o La Carreta $10.000; y muchas ofertas más.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes; todos los medios de pago."
     ]
   },
   {
@@ -42,9 +42,9 @@ window.BUSINESSES = [
     "address": "Villegas 176",
     "phone": "2926409906",
     "offers": [
-      "20% de reintegro con Cuenta DNI lunes a viernes.",
-      "Productos para diabéticos, sin TACC y veganos; integrales listos para consumir.",
-      "Tartas, burritos, budines, milanesas rellenas, empanadas, pizzas, medialunas y alfajores sin TACC."
+      "20% de descuento Carb Blocker x 60 comprimidos.",
+      "Productos para diabéticos, sin TACC y veganos; productos integrales listos para consumir.",
+      "Tartas, burritos, buñuelos, milanesas rellenas de verdura y queso, empanadas, tartas y pizzas, medialunas, budines y alfajores sin TACC. Para veganos: chorizos, hamburguesas, nuggets y salchichas."
     ]
   },
   {
@@ -56,7 +56,7 @@ window.BUSINESSES = [
     "offers": [
       "20% de reintegro con Cuenta DNI de lunes a viernes.",
       "20% de descuento pagando en efectivo.",
-      "Bolsa de papa $36.000; ensaladas y sopas surtidas; espinaca, acelga, rúcula, coliflor y lechuga de la quinta."
+      "Bolsas de papa y cebolla; ensaladas y sopas surtidas; espinaca, acelga, rúcula, coliflor y lechuga de la quinta."
     ]
   },
   {
@@ -103,9 +103,10 @@ window.BUSINESSES = [
     "phone": "2926478218",
     "offers": [
       "3 kg de pata muslo $12.999; 2 pollos enteros $25.300; 2 kg de milanesas de carne o pollo $18.500.",
-      "2 kg de aguja $19.990; asado $17.000/kg; vacío $20.000/kg; ¡y muchas ofertas más!",
+      "2 kg de aguja $19.990; asado $17.000/kg; vacío $20.000/kg; y muchas ofertas más.",
       "20% de reintegro con Cuenta DNI de lunes a viernes."
-    ]
+    ],
+    "subtitle": "Pollería y Carnicería"
   },
   {
     "logo": "assets/logo_original_majo_macarenco.jpeg",
@@ -150,9 +151,9 @@ window.BUSINESSES = [
     "address": "Brandsen 145",
     "phone": "2926473083",
     "offers": [
-      "15% descuento llevando una prenda; 20% dos; 25% tres; 30% cuatro o más. Solo efectivo.",
-      "Visa y Mastercard 3 o 6 cuotas sin interés.",
-      "30% reintegro + 6 cuotas sin interés Banco Provincia viernes y sábados."
+      "15% de descuento llevando una prenda; 20% llevando 2; 25% llevando 3; 30% llevando 4 prendas o más. Solo en efectivo.",
+      "Visa y Mastercard: 3 o 6 cuotas sin interés.",
+      "30% de reintegro + 6 cuotas sin interés Banco Provincia viernes y sábados."
     ]
   },
   {
@@ -185,9 +186,9 @@ window.BUSINESSES = [
     "address": "Mateo Llovera 257",
     "phone": "2926457432",
     "offers": [
-      "Distribuidora mayorista para supermercados, autoservicios, almacenes, pet shops y kioscos.",
-      "Alimento para mascotas BAIRES: Kongo, Kongo Gold, Voraz, Maintenance, Carnix, Old Prince y Fawna.",
-      "Marcas: Don Satur, Nucette, Virulana, Elegante, Trío, 9 de Oro, Riera, Fantoche, Krachitos, Menoyo, Bahía, La Banda y CBSé."
+      "Marcas de alimentos para mascotas línea BAIRES: Kongo, Kongo Gold, Voraz, Maintenance, Carnix, Old Prince y Fawna.",
+      "Don Satur, Nucette, Virulana, Elegante, Trio, 9 de Oro, Riera, Fantoche, Krachitos, Menoyo, Enlatados Bahía y La Banda, CBSé.",
+      "Atendemos supermercados, autoservicios, almacenes, pet shops y kioscos."
     ]
   },
   {
@@ -212,15 +213,20 @@ window.BUSINESSES = [
       "Plan Z con Tarjeta Naranja todos los días.",
       "6 cuotas sin interés y 30% ahorro Banco Provincia; 20% descuento efectivo."
     ],
-    "logo": "assets/logo_original_pural.png"
+    "logo": "assets/logo_original_mar_a_modas.png"
   },
   {
     "name": "Íntima",
     "category": "Indumentaria y Calzado",
     "address": "Sarmiento 260",
     "phone": "2926418135",
-    "offers": [],
-    "logo": "assets/logo_original_mar_a_modas.png"
+    "offers": [
+      "Llegaron los trajes de baño para la temporada.",
+      "Pijamas juveniles $10.000; pijamas dama $30.000; camisones $15.000; musculosas $15.000.",
+      "Corpiños Sweet Victorian 2x1; abonando en efectivo 10% de descuento; de lunes a viernes 20% de reintegro con Cuenta DNI.",
+      "Horario: 9:00 a 13:00."
+    ],
+    "logo": "assets/logo_original_ntima.png"
   },
   {
     "name": "S & T Calzados",
@@ -300,7 +306,7 @@ window.BUSINESSES = [
     "offers": [
       "Zapatillas importadas; lunes a viernes 20% reintegro Cuenta DNI.",
       "Todos los días 3 cuotas sin interés Banco Provincia adherido a Cuenta DNI.",
-      "Miércoles y sábados promociones con Visa/Mastercard y Banco Provincia; Elebar 25% ahorro y 9 cuotas sin interés."
+      "Elebar 25% ahorro y 9 cuotas sin interés."
     ],
     "logo": "assets/logo_moda_urbana_correcto.jpg"
   },
@@ -310,9 +316,9 @@ window.BUSINESSES = [
     "address": "French 4371, Pueblo San José",
     "phone": "2926470748",
     "offers": [
-      "Indumentaria urbana teens y preteens, talles 12 al 18 y S-M adulto.",
-      "Instagram @chill.indumentaria.",
-      "Promo primavera: 15% descuento en remeras clásicas, oversize y boxy."
+      "Indumentaria urbana para teens y preteens; talles 12 al 18 y S-M de adulto.",
+      "Venta online en Instagram: @chill.indumentaria. WhatsApp: 2926-470748.",
+      "Promo primavera: 15% OFF en remeras clásicas, oversize y boxy; 10% OFF comprando 2 prendas en un pago."
     ],
     "logo": "assets/logo_chill_correcto.jpg"
   },
@@ -322,8 +328,9 @@ window.BUSINESSES = [
     "address": "Las Heras 97",
     "phone": "2926462313",
     "offers": [
-      "Remeras desde $15.000; musculosas $10.000; blusas $20.000 y $25.000.",
-      "Pantalón Palazzo $22.000; miércoles y sábados 3 cuotas sin interés a precio de efectivo."
+      "¡Llegaron las novedades de verano! Conjuntos sastreros, camisas, blusas, cintos, vestidos, monos y palazos.",
+      "Miércoles y sábados: 3 cuotas sin interés a precio de efectivo.",
+      "3 y 6 cuotas con VISA o Mastercard bancarias."
     ],
     "logo": "assets/logo_lunea_correcto.jpg"
   },
@@ -479,7 +486,8 @@ window.BUSINESSES = [
     "address": "",
     "phone": "2926403253",
     "offers": [
-      "Fletes, mudanzas, remolques y auxilios las 24 horas."
+      "Fletes, mudanzas, remolques y auxilios las 24 hs.",
+      "Agendá tu número: 2926-403253."
     ]
   },
   {
@@ -489,8 +497,9 @@ window.BUSINESSES = [
     "address": "Santa Trinidad y zona",
     "phone": "2926453496",
     "offers": [
-      "Corte de pasto, limpieza de patios y terrenos, mantenimiento general.",
-      "Presupuestos sin cargo."
+      "Responsabilidad y prolijidad: corte de pasto, limpieza de patios y terrenos.",
+      "Mantenimiento general en Santa Trinidad y zona.",
+      "Presupuestos sin cargo; descuentos para jubilados y nuevos clientes."
     ]
   },
   {
@@ -500,8 +509,9 @@ window.BUSINESSES = [
     "address": "",
     "phone": "2923679853",
     "offers": [
-      "Comisiones a Capital y GBA, retiro y entrega de encomiendas y mercadería.",
-      "Retiros en Flores, pagos, cobros y entrega de documentación."
+      "Servicio de comisiones a Capital y GBA.",
+      "Retiro y entrega de encomiendas; retiro de mercadería y retiros en Flores.",
+      "Pagos, cobros y entrega de documentación."
     ]
   },
   {
@@ -544,9 +554,9 @@ window.BUSINESSES = [
     "address": "Hipólito Yrigoyen esquina Sargento Cabral",
     "phone": "2926-548306",
     "offers": [
-      "Panadería y pastelería artesanal; productos frescos.",
-      "Abierto de lunes a domingo de 7:00 a 20:30; todos los medios de pago.",
-      "20% reintegro con Cuenta DNI de lunes a viernes."
+      "Tradición familiar y oficio de toda la vida: hermanos maestros factureros y pasteleros con más de 30 años de experiencia.",
+      "Abierto de lunes a domingo de 7:00 a 20:30 hs. Todos los medios de pago.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes."
     ],
     "logo": "assets/logo_original_moka_bakery.jpg"
   },
@@ -556,9 +566,9 @@ window.BUSINESSES = [
     "address": "25 de Febrero 304",
     "phone": "2926-497101",
     "offers": [
-      "Pata muslo 15 kg $40.000; pollo entero 20 kg $70.000.",
-      "Medallones de merluza 6 kg $20.400; medallones de pollo 6 kg $29.400.",
-      "Queso cremoso, papas congeladas, prepizzas artesanales y más."
+      "Cajón 15 kg de pata muslo $40.000; cajón 20 kg de pollo entero $70.000.",
+      "Caja 6 kg de medallones de merluza $20.400; caja 6 kg de medallones de pollo $29.400.",
+      "Queso cremoso por horma $7.950/kg; papas congeladas x 2 kg $11.200; prepizzas artesanales x 2 $4.500; y muchas ofertas más."
     ],
     "logo": "assets/logo_original_distrisua.png"
   },
@@ -581,7 +591,8 @@ window.BUSINESSES = [
     "phone": "2926-401805",
     "offers": [
       "Variedad en regalería, golosinas y bebidas.",
-      "Abierto hasta las 23:00; servicio de Rapipago."
+      "Abierto hasta las 23:00 hs.",
+      "Servicio de Rapipago."
     ],
     "logo": "assets/logo_kiosco_balcarce.jpg"
   },
@@ -649,7 +660,9 @@ window.BUSINESSES = [
     "address": "Belgrano esquina Sarmiento",
     "phone": "2926-500643",
     "offers": [
-      "Hasta 30% descuento en perfumería seleccionada; 3 cuotas sin interés en Lidherma."
+      "Hasta 50% de descuento en productos seleccionados de perfumería; 3 cuotas sin interés en Lidherma.",
+      "10% de descuento en perfumes martes, jueves y sábados.",
+      "Descuentos en nebulizadores, balanzas y oxímetros; 30% de descuento en lentes con graduación."
     ],
     "logo": "assets/logo_original_farmacia_schuvab.jpeg"
   },
@@ -659,7 +672,9 @@ window.BUSINESSES = [
     "address": "Mitre esquina Brandsen",
     "phone": "2926-523894",
     "offers": [
-      "Descuentos en nebulizadores y tensiómetros."
+      "Descuentos en nebulizadores y tensiómetros.",
+      "10% de descuento en perfumes de lunes a viernes.",
+      "20% de descuento los sábados en perfumería."
     ],
     "logo": "assets/logo_original_farmacia_del_pueblo.jpeg"
   },
@@ -670,8 +685,8 @@ window.BUSINESSES = [
     "phone": "2926-409706",
     "offers": [
       "Este mes cumplimos 30 años acompañándote.",
-      "Martes y sábados: ruleta de descuentos en perfumería y regalos sorpresa.",
-      "Además, con tu compra en perfumería te llevás un cupón para participar del gran sorteo por $5.000.000 el 27 de noviembre."
+      "Martes y sábados: ruleta con descuentos en perfumería y regalos sorpresa.",
+      "Con tu compra en perfumería te llevás un cupón para participar del sorteo por $5.000.000 el 27 de noviembre."
     ],
     "logo": "assets/logo_original_farmacia_g_mez.jpeg"
   },
@@ -681,7 +696,9 @@ window.BUSINESSES = [
     "address": "Belgrano 1269",
     "phone": "2926-500905",
     "offers": [
-      "Hasta 40% en Eucerin, ISDIN, Vichy y La Roche-Posay; hasta 35% en otras marcas seleccionadas."
+      "Hasta 50% de descuento en Eucerin, ISDIN, Vichy y La Roche-Posay.",
+      "Hasta 40% de descuento en Dermaglós y Caviahue; preparados especiales.",
+      "Envíos sin cargo; hasta 4 cuotas sin interés Banco Provincia jueves y viernes; aceptamos todos los bonos de descuento."
     ],
     "logo": "assets/logo_original_farmacia_fonzo.jpeg"
   },
@@ -691,7 +708,9 @@ window.BUSINESSES = [
     "address": "Lamadrid 934",
     "phone": "2926-409268",
     "offers": [
-      "Tratamientos con plasma rico en plaquetas para reducir dolor e inflamación."
+      "Tratamientos con plasma rico en plaquetas: reducción del dolor e inflamación en artritis, artrosis, dolores de espalda, rodilla y hombro, postquirúrgico y tendinitis del codo.",
+      "Rejuvenecimiento de tejidos: arrugas o celulitis; alopecia.",
+      "Tratamientos de ozonoterapia."
     ],
     "logo": "assets/logo_original_dr_sergio_mainini.png"
   },
@@ -711,7 +730,9 @@ window.BUSINESSES = [
     "address": "Juana Azurduy 2623, Santa Trinidad; Guayaquil 72, Coronel Suárez",
     "phone": "2926-457153",
     "offers": [
-      "Dos salones equipados para hasta 60 personas; horario de 20 a 01 hs."
+      "Dos salones: Juana Azurduy 2623, Santa Trinidad; Guayaquil 72, Coronel Suárez.",
+      "Salón totalmente equipado hasta 60 personas; horario de 20:00 a 01:00 hs.",
+      "Sin vajilla $180.000; con vajilla $200.000."
     ],
     "logo": "assets/logo_original_quincho_las_vega.jpeg"
   },
@@ -721,7 +742,9 @@ window.BUSINESSES = [
     "address": "Belgrano 924",
     "phone": "2926-400616",
     "offers": [
-      "Descuentos para jubilados, docentes, salud, policías y bomberos."
+      "Martes de jubilados: 10% de descuento; miércoles de docentes: 10%.",
+      "Jueves de personal de salud, policías y bomberos: 10% de descuento.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes; envíos sin cargo para compras mayores a $15.000."
     ],
     "logo": "assets/logo_original_todo_limpics.jpeg"
   },
@@ -741,9 +764,9 @@ window.BUSINESSES = [
     "address": "",
     "phone": "2926-454362",
     "offers": [
-      "Celulares, Smart TV, heladeras, lavarropas, cocinas, muebles y colchones.",
-      "Consultá las ofertas y las formas de financiación en la tienda.",
-      "Todos los medios de pago."
+      "Celebramos 10 años. Envíos sin cargo a domicilio.",
+      "Ofertas especiales en placards, camas y mesas rack para TV.",
+      "Todos los medios de pago; financiación propia en cuotas semanales, quincenales o mensuales."
     ],
     "logo": "assets/logo_original_casa_gonzalo.jpeg"
   },
@@ -753,7 +776,9 @@ window.BUSINESSES = [
     "address": "Fundadores 2569, Santa Trinidad",
     "phone": "2926-452126",
     "offers": [
-      "Productos de limpieza; sábados 10% de descuento en efectivo o transferencia."
+      "Productos de limpieza.",
+      "Sábados: 10% de descuento en efectivo o transferencia.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes; envíos sin cargo para compras mayores a $15.000. Nuevo ingreso: perlas aromáticas."
     ],
     "logo": "assets/logo_original_m_y_l.png"
   },
@@ -763,9 +788,8 @@ window.BUSINESSES = [
     "address": "Villegas 242",
     "phone": "2926-401177",
     "offers": [
-      "Este mes cumplimos 1 año en nuestro nuevo local. Con tu compra participás en un sorteo por 3 órdenes de compra; completá tu cupón con cada compra.",
-      "10% de descuento pagando en efectivo, mencionando Suárez Ahorra.",
-      "15% de descuento.",
+      "Este mes cumplimos 1 año en nuestro nuevo local: con tu compra participás en un sorteo por 3 órdenes de compra.",
+      "10% de descuento pagando en efectivo, mencionando Suárez Ahorra; 15% de descuento.",
       "Envíos sin cargo en compras superiores a $10.000."
     ],
     "logo": "assets/logo_pural_correcto.png"
@@ -786,17 +810,20 @@ window.BUSINESSES = [
     "address": "Av. Libertad esquina Belgrano",
     "phone": "",
     "offers": [
-      "Productos de fabricación propia: esponjas, trapos de piso, repasadores y más."
+      "Colaborá con el Taller comprando productos de fabricación propia.",
+      "Escobillones, trapos de piso, rejillas y bolsas para basura."
     ],
     "logo": "assets/logo_original_taller_protegido_coronel_su_rez.jpeg"
   },
   {
-    "name": "Refrigeración Berlain",
+    "name": "Refrigeración Beriain",
     "category": "Servicios",
     "address": "",
     "phone": "2926-466664",
     "offers": [
-      "Reparación de heladeras familiares y comerciales, cámaras frigoríficas y carga de gas."
+      "Reparación de heladeras familiares, comerciales y cámaras frigoríficas; carga de gas.",
+      "Instalación y reparación de aires acondicionados.",
+      "Fallas eléctricas, detección de fugas y mantenimiento preventivo."
     ],
     "logo": "assets/logo_original_refrigeraci_n_beriain.jpeg"
   },
@@ -818,7 +845,9 @@ window.BUSINESSES = [
     "address": "Ituzaingó 2723, Santa Trinidad; San Pablo 1080, San José",
     "phone": "2926-493707 / 2926-456759",
     "offers": [
-      "Artículos descartables para comercios; promociones en sobres de panadería y más."
+      "Promociones en sobres de panadería y muchas ofertas más.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes.",
+      "Dos direcciones: Ituzaingó 2723, Santa Trinidad; San Pablo 1080, San José."
     ],
     "logo": "assets/logo_descartables_correcto.jpg"
   },
@@ -828,7 +857,9 @@ window.BUSINESSES = [
     "address": "Garibaldi 274",
     "phone": "2926-404473",
     "offers": [
-      "Joyas, relojes y regalos especiales."
+      "Joyas, relojes y regalos especiales.",
+      "Servicio de relojes y compostura de joyas en taller propio; cambio de pilas.",
+      "Todo con la mejor atención: vení a elegir el regalo para mamá."
     ],
     "logo": "assets/logo_schnegelberger_correcto.jpg"
   },
@@ -838,7 +869,9 @@ window.BUSINESSES = [
     "address": "Av. Balcarce 820",
     "phone": "2926-460469",
     "offers": [
-      "Regalería, aromas y detalles para transformar tus espacios."
+      "Regalería, aromas y detalles para transformar tus espacios.",
+      "Almohadones en oferta: el juego solo $30.000; cortinas, caminos de mesa, bandejas y perfuminas.",
+      "Forma de pago: efectivo o transferencia."
     ],
     "logo": "assets/logo_petalos_correcto.jpg"
   },
@@ -848,7 +881,9 @@ window.BUSINESSES = [
     "address": "Belgrano 1927",
     "phone": "2926-517763",
     "offers": [
-      "Home diffuser, home spray, vasos Quencher y regalos."
+      "Regalos para siempre. Promo aromas $23.500; auriculares $12.000; vasos Quencher $25.000.",
+      "Mates imperiales + bombilla $35.000; termos media manija $20.000.",
+      "Regalos para bebés, ajuares, niditos y almohadones de amamantar. Aceptamos todas las tarjetas y Mercado Pago."
     ],
     "logo": "assets/logo_para_siempre_correcto.jpg"
   },
@@ -868,9 +903,9 @@ window.BUSINESSES = [
     "address": "Av. Conturbi esquina Belgrano",
     "phone": "2926-417627",
     "offers": [
-      "Agendas, planificadores y almanaques 2027; llegó el cotillón para Halloween.",
-      "De lunes a viernes: 20% de reintegro con Cuenta DNI.",
-      "10% de reintegro en 4 o 6 cuotas sin interés con tarjetas de crédito Banco Provincia, de lunes a viernes."
+      "Agendas, planificadores y almanaques 2027.",
+      "Llegó el cotillón para comuniones y fiestas; todo el cotillón para Navidad.",
+      "De lunes a viernes: 20% de reintegro con Cuenta DNI; 10% de reintegro en 4 o 6 cuotas sin interés con tarjetas de crédito Banco Provincia."
     ],
     "logo": "assets/logo_la_esquina.png"
   },
@@ -880,7 +915,9 @@ window.BUSINESSES = [
     "address": "Lamadrid 920",
     "phone": "2926-584154",
     "offers": [
-      "Todo el cotillón para tus fiestas."
+      "Todo el cotillón para tus fiestas.",
+      "Todos los medios de pago.",
+      "Abierto los sábados a la tarde también."
     ],
     "logo": "assets/logo_pastelito.png"
   },
@@ -890,8 +927,9 @@ window.BUSINESSES = [
     "address": "Catriel 7 esquina Logia Lautaro",
     "phone": "2926-464137",
     "offers": [
-      "Artículos de librería y juguetería; personalización de tazas, remeras y cuadros.",
-      "15% de descuento pagando en efectivo."
+      "Artículos de librería y juguetería; personalizamos tazas, remeras y lo que quieras.",
+      "Cuadros montados en madera, tazas personalizadas y agendas 2027.",
+      "15% de descuento en efectivo; 3 cuotas sin interés con tarjetas bancarias Banco Provincia; 4 cuotas sin interés y 10% de reintegro."
     ],
     "logo": "assets/logo_matices.png"
   },
@@ -902,8 +940,8 @@ window.BUSINESSES = [
     "phone": "2926-546653",
     "offers": [
       "Librería y juguetería.",
-      "10% de descuento en efectivo o transferencia.",
-      "20% de reintegro con Cuenta DNI de lunes a viernes."
+      "De lunes a viernes: 20% de reintegro con Cuenta DNI.",
+      "Si tu compra supera los $5.000: 10% de descuento en efectivo o transferencia; 3 cuotas sin interés con tarjetas de crédito bancarias, Elebar y Favacard."
     ],
     "logo": "assets/logo_tinta_y_papel.png"
   },
@@ -923,7 +961,9 @@ window.BUSINESSES = [
     "address": "Coronel Suárez",
     "phone": "1165088575",
     "offers": [
-      "Alimentos para mascotas y accesorios; envíos a domicilio sin cargo."
+      "Alimentos para mascotas: Voraz, Kongo, Kongo Gold, Old Prince, Fawna, Carnix y Sabrositos.",
+      "Hacé tu pedido telefónico o por WhatsApp y te lo llevamos a tu casa sin cargo.",
+      "Lunes, miércoles y viernes: 10% de descuento pagando en efectivo o transferencia."
     ],
     "logo": "assets/logo_la_cucha.jpg"
   },
@@ -1011,7 +1051,8 @@ window.BUSINESSES = [
     "address": "Av. Alemanes del Volga 1009, Santa María",
     "phone": "",
     "offers": [
-      "15% de descuento en efectivo o transferencia."
+      "Platos playos de diario $1.000; copas $3.900; repasadores $1.800.",
+      "Cortinas de baño tela rústica $19.400; protector de cortina $7.150; ganchos $14.900."
     ],
     "logo": "assets/logo_bora_bora_home.png"
   },
@@ -1047,8 +1088,8 @@ window.BUSINESSES = [
     "website": "https://fava.com.ar",
     "offers": [
       "Celulares, Smart TV, heladeras, lavarropas, cocinas, muebles y colchones.",
-      "Las mejores ofertas y formas de financiación en artículos del hogar.",
-      "Todos los medios de pago. Web: https://fava.com.ar/tienda"
+      "Ingresá a la tienda y comprá lo que quieras desde la sucursal de Sarmiento 163.",
+      "Las mejores ofertas y formas de financiación en artículos del hogar. Todos los medios de pago. https://fava.com.ar/tienda"
     ]
   },
   {
@@ -1059,7 +1100,7 @@ window.BUSINESSES = [
     "phone": "2926-501399 / 2926-404152",
     "website": "https://fava.com.ar",
     "offers": [
-      "Solicitá tu préstamo en Sarmiento 163.",
+      "Solicitá tu préstamo en nuestra sucursal de Sarmiento 163.",
       "Hasta $2.500.000; hasta 24 cuotas fijas y en pesos.",
       "https://fava.com.ar/prestamos"
     ]
@@ -1072,8 +1113,8 @@ window.BUSINESSES = [
     "phone": "2926-405506 / 2926-404152",
     "website": "https://fava.com.ar",
     "offers": [
-      "Solicitá tu tarjeta en Sarmiento 163.",
-      "Mínimos requisitos, beneficios y descuentos exclusivos en tiendas de Suárez.",
+      "Solicitá tu tarjeta en nuestra sucursal de Sarmiento 163.",
+      "Mínimos requisitos; beneficios y descuentos exclusivos en tiendas de Suárez.",
       "Promociones exclusivas todas las semanas. https://fava.com.ar/tarjeta"
     ]
   },
@@ -1084,9 +1125,9 @@ window.BUSINESSES = [
     "address": "Lamadrid 891",
     "phone": "2926456599",
     "offers": [
-      "Circuitos, viajes y turismo.",
-      "Viajes en diciembre: Mar del Plata 04/12 desde $279.000; Termas de Federación 28/12 desde $489.000; Villa de Merlo 29/12 desde $389.000.",
-      "Comunicate para recibir asesoramiento."
+      "Tu próximo viaje es con FF Aventura y Circuitos Viajes y Turismo.",
+      "Viajes en diciembre: Mar del Plata 04/12 desde $279.000; Montevideo 04/12 desde $499.000; Jamaica 05/12 desde US$ 2.599.",
+      "Termas de Federación 28/12 desde $489.000; Villa de Merlo 29/12 desde $389.000. Comunicate y te asesoramos."
     ]
   },
   {
@@ -1094,9 +1135,10 @@ window.BUSINESSES = [
     "category": "Farmacias y Salud",
     "logo": "assets/logo_farmacia_coronel_suarez.png",
     "address": "Avellaneda esquina Lavalle",
-    "phone": "2926500906",
+    "phone": "2926-500905",
     "offers": [
-      "La promoción publicada excluye medicamentos; consultar vigencia."
+      "Jueves de jubilados: 15% de descuento en efectivo o transferencia.",
+      "La promoción excluye medicamentos."
     ]
   },
   {
@@ -1210,6 +1252,138 @@ window.BUSINESSES = [
       "Indumentaria para chicos.",
       "3 y 6 cuotas sin interés con tarjetas VISA y MASTERCARD.",
       "20% OFF abonando en efectivo."
+    ]
+  },
+  {
+    "logo": "assets/logo_punto_medio.jpg",
+    "name": "Punto Medio Polirrubro",
+    "category": "Alimentos y Bebidas",
+    "address": "Las Heras 568",
+    "phone": "2926-431375",
+    "offers": [
+      "Golosinas y bebidas.",
+      "Artículos de librería y productos de almacén.",
+      "A pasitos de Plaza Lainez; abierto todos los días de 08:00 a 23:00 hs."
+    ]
+  },
+  {
+    "logo": "assets/logo_eneldo.jpg",
+    "name": "Eneldo Mercado Natural",
+    "category": "Alimentos y Bebidas",
+    "address": "Lamadrid 1324",
+    "phone": "2926-492143",
+    "offers": [
+      "Alimentos saludables.",
+      "Productos sustentables y cosmética natural.",
+      "Todos los medios de pago; 20% de reintegro con Cuenta DNI de lunes a viernes."
+    ]
+  },
+  {
+    "logo": "assets/logo_el_kaulier.jfif",
+    "name": "El Kaulier Carnicería",
+    "category": "Alimentos y Bebidas",
+    "address": "Vollmer 875, Pueblo San José",
+    "phone": "2926-495999",
+    "offers": [
+      "¡Más de 30 años en el rubro! 20% de reintegro con Cuenta DNI de lunes a viernes.",
+      "2 kg de milanesas de ternera $23.000; 2 kg de pulpa de cerdo $16.000; 2 kg de chuletas de cerdo $15.000.",
+      "Combo: 1 kg de milanesas + 1 kg de pulpa + 1 kg de chuletitas, todo de cerdo, $25.000."
+    ]
+  },
+  {
+    "logo": "assets/logo_ga_professional_hair.jfif",
+    "name": "G-A Professional Hair",
+    "category": "Cuidado Personal",
+    "address": "San Martín 792",
+    "phone": "3471-684989 / 249-4522972",
+    "offers": [
+      "Salón unisex. Solicita tu turno: Ana 3471-684989; Germán 249-4522972.",
+      "Cortes, coloración y reflejos; peinados, manicuria y maquillajes.",
+      "Alisados láser / fotónico y botox capilar."
+    ]
+  },
+  {
+    "logo": "assets/logo_estetica_go.jpg",
+    "name": "Estética GO de Guada Ortmann",
+    "category": "Cuidado Personal",
+    "address": "Rivadavia 431",
+    "phone": "2926-500082",
+    "offers": [
+      "Belleza, bienestar y confianza.",
+      "Servicios destacados: HIFU facial, liposonix, tratamientos faciales, uñas, cejas y pestañas.",
+      "Solicitá tu turno al 2926-500082."
+    ]
+  },
+  {
+    "logo": "assets/logo_ivana_flores.jpg",
+    "name": "Lic. Ivana Flores Kinesióloga",
+    "category": "Farmacias y Salud",
+    "address": "Baigorria 1145",
+    "phone": "2923-443858",
+    "offers": [
+      "Consultorio de rehabilitación kinesiológica.",
+      "Lesiones traumatológicas y lesiones deportivas.",
+      "Atención en consultorio y a domicilio. Solicitá tu turno al 2923-443858."
+    ]
+  },
+  {
+    "logo": "assets/logo_tintoreria_max.jfif",
+    "name": "Tintorería Max",
+    "category": "Hogar",
+    "address": "Sarmiento 335",
+    "phone": "2926-521714",
+    "offers": [
+      "Cuidamos tus prendas para que luzcan siempre impecables.",
+      "Limpieza de ropa en general; limpieza de vestidos y prendas delicadas; lavado de acolchados.",
+      "Limpieza de alfombras y trajes. Confianza y experiencia."
+    ]
+  },
+  {
+    "logo": "assets/logo_sabrositos.jpg",
+    "name": "Sabrositos Distribuidor Oficial",
+    "category": "Mascotas",
+    "address": "Av. H. Yrigoyen 1026; Av. San Martín 1363",
+    "phone": "2926-453458",
+    "offers": [
+      "Toda la línea Sabrositos y Sabrofood.",
+      "Alimentos para perros adultos y cachorros; alimentos para gatos.",
+      "Encontrá ofertas especiales en nuestra sucursal. Envíos sin cargo."
+    ]
+  },
+  {
+    "logo": "assets/logo_don_horno.jpg",
+    "name": "Don Horno Pizzas y Empanadas",
+    "category": "Restaurantes, Bares, Rotiserías y Heladerías",
+    "address": "Lamadrid 1168",
+    "phone": "2926-523801",
+    "offers": [
+      "El sabor casero de mamá: pizzas y empanadas innovadoras.",
+      "Nuestros gustos: Braseado Patagónico, Perla Azul, pastel de papa, cheeseburger y bondiola + cheddar.",
+      "Y los gustos de siempre: carne, pollo, jamón y queso."
+    ]
+  },
+  {
+    "logo": "assets/logo_maria_victoria_schamber.png",
+    "name": "María Victoria Schamber Abogada",
+    "category": "Servicios Profesionales",
+    "address": "Euzkadi 562",
+    "phone": "2926-402434",
+    "offers": [
+      "Asesoramiento y atención personalizada.",
+      "Sucesiones con o sin testamento; derecho de familia y divorcios.",
+      "Contratos, desalojos, ejecución de cheques y pagarés."
+    ]
+  },
+  {
+    "logo": "assets/logo_gabriela_paiz.jfif",
+    "name": "Gabriela Paiz Mandataria Nacional",
+    "category": "Servicios Profesionales",
+    "address": "Granaderos 252",
+    "phone": "2286-401356",
+    "offers": [
+      "Gestoría del automotor.",
+      "Transferencias, informes de dominio, patentes e infracciones.",
+      "Duplicado de chapas patente, altas y bajas, seguros."
     ]
   }
 ];

@@ -17,3 +17,19 @@ Pendiente antes de publicar:
 - Publicar en hosting HTTPS gratuito y probar en teléfono y computadora.
 
 No completar los datos faltantes por suposición. Las fichas sin información confirmada deben verificarse con el usuario antes de publicar.
+
+
+Actualización para la semana del 23 al 28 de noviembre de 2026:
+- Se actualizó la fecha visible de la pantalla principal.
+- Se incorporaron 11 fichas nuevas con logos extraídos de las páginas PNG de la guía: Punto Medio Polirrubro, Eneldo Mercado Natural, El Kaulier Carnicería, G-A Professional Hair, Estética GO de Guada Ortmann, Lic. Ivana Flores Kinesióloga, Tintorería Max, Sabrositos Distribuidor Oficial, Don Horno Pizzas y Empanadas, María Victoria Schamber Abogada y Gabriela Paiz Mandataria Nacional.
+- Se actualizaron promociones y datos de varias fichas según la guía semanal recibida.
+- Se corrigieron las asociaciones de logos de María Modas e Íntima y el teléfono de Farmacia Coronel Suárez.
+- Los logos de las 11 fichas nuevas se recortaron de las páginas PNG proporcionadas; revisar su nitidez en móvil antes de publicar.
+
+ACTUALIZACIÓN 23–28/11/2026
+- Se conservaron la estructura y el diseño de la versión de revisión.
+- La fecha de la pantalla principal indica 23 al 28 de noviembre de 2026.
+- Se integraron los 11 logos originales enviados por el usuario; la interfaz los muestra con object-fit: contain para evitar recortes y deformaciones.
+- Se conservan 118 fichas de comercios y servicios.
+- GPS: la app solicita permiso al tocar “Usar mi ubicación”. Si el usuario autoriza, usa las coordenadas como origen al abrir “Cómo llegar” en Google Maps. El mapa embebido de OpenStreetMap es una vista general estática y no muestra marcadores individuales.
+- No se publicó nada en GitHub.
