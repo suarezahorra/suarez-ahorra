@@ -33,3 +33,10 @@ ACTUALIZACIÓN 23–28/11/2026
 - Se conservan 118 fichas de comercios y servicios.
 - GPS: la app solicita permiso al tocar “Usar mi ubicación”. Si el usuario autoriza, usa las coordenadas como origen al abrir “Cómo llegar” en Google Maps. El mapa embebido de OpenStreetMap es una vista general estática y no muestra marcadores individuales.
 - No se publicó nada en GitHub.
+
+ACTUALIZACIÓN DE FICHAS — 30/11 AL 05/12/2026
+- Se actualizaron las fichas de Moka Bakery, Distrisua, La Cresta Pollería, Eneldo Mercado Natural, La Fruta Madre, Pural, MyL, Lunéa y WK Services usando las páginas PNG de la guía como fuente.
+- WK Services ahora muestra la dirección Av. Alemanes del Volga 4648, teléfono 2926-497753, 10% de descuento mencionando Suárez Ahorra y retiro/entrega a domicilio sin cargo.
+- Se verificó la ficha y el logo de Dos Puntos Mercería.
+- Se conserva la fecha principal: del 30 de noviembre al 05 de diciembre.
+- El rubro Kioscos y Golosinas está ubicado alfabéticamente entre Joyerías y Librerías.

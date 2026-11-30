@@ -133,18 +133,6 @@ window.BUSINESSES = [
     ]
   },
   {
-    "logo": "assets/logo_original_valeria_bentos.jpeg",
-    "name": "Valeria Bentos",
-    "category": "Cuidado Personal",
-    "address": "Garibaldi 40",
-    "phone": "2926521714",
-    "offers": [
-      "Estética integral, limpieza facial y tratamientos estéticos.",
-      "Hollywood Peel, depilación láser, borrado de tatuajes, HIFU 25D, tratamiento láser de onicomicosis.",
-      "Alisado láser fotónico sin formol, shock de keratina y cauterizado."
-    ]
-  },
-  {
     "logo": "assets/logo_original_el_triunfo_shop.jpeg",
     "name": "El Triunfo Shop",
     "category": "Deportes",
@@ -213,7 +201,7 @@ window.BUSINESSES = [
       "Plan Z con Tarjeta Naranja todos los días.",
       "6 cuotas sin interés y 30% ahorro Banco Provincia; 20% descuento efectivo."
     ],
-    "logo": "assets/logo_original_mar_a_modas.png"
+    "logo": "assets/logo_maria_modas_usuario.png"
   },
   {
     "name": "Íntima",
@@ -226,7 +214,7 @@ window.BUSINESSES = [
       "Corpiños Sweet Victorian 2x1; abonando en efectivo 10% de descuento; de lunes a viernes 20% de reintegro con Cuenta DNI.",
       "Horario: 9:00 a 13:00."
     ],
-    "logo": "assets/logo_original_ntima.png"
+    "logo": "assets/logo_intima_usuario.png"
   },
   {
     "name": "S & T Calzados",
@@ -326,11 +314,13 @@ window.BUSINESSES = [
     "name": "Lunéa",
     "category": "Indumentaria y Calzado",
     "address": "Las Heras 97",
-    "phone": "2926462313",
+    "phone": "2926-462313",
     "offers": [
-      "¡Llegaron las novedades de verano! Conjuntos sastreros, camisas, blusas, cintos, vestidos, monos y palazos.",
-      "Miércoles y sábados: 3 cuotas sin interés a precio de efectivo.",
-      "3 y 6 cuotas con VISA o Mastercard bancarias."
+      "¡Chicas! Llegaron las novedades de verano.",
+      "Conjuntos sastreros, camisas, blusas, cintos, vestidos y monos.",
+      "Miércoles, viernes y sábados: 3 cuotas sin interés a precio de efectivo.",
+      "3 y 6 cuotas con VISA o Mastercard bancarias.",
+      "Prendas desde $10.000."
     ],
     "logo": "assets/logo_lunea_correcto.jpg"
   },
@@ -422,17 +412,6 @@ window.BUSINESSES = [
       "Lasaña $12.000; ñoquis $6.000/kg; fideos frescos $5.000/kg."
     ],
     "logo": "assets/logo_punto_casero_correcto.jpg"
-  },
-  {
-    "logo": "assets/logo_original_fauna.png",
-    "name": "Fauna",
-    "category": "Restaurantes, Bares, Rotiserías y Heladerías",
-    "address": "Sarmiento 72",
-    "phone": "2926525797",
-    "offers": [
-      "Viernes, sábados y domingos: platos del chef Fausto Prieto con música.",
-      "Reservas: 2926-525797."
-    ]
   },
   {
     "logo": "assets/logo_original_cafe_de_la_casa.png",
@@ -551,11 +530,12 @@ window.BUSINESSES = [
   {
     "name": "Moka Bakery",
     "category": "Alimentos y Bebidas",
-    "address": "Hipólito Yrigoyen esquina Sargento Cabral",
+    "address": "Hipólito Yrigoyen 798 esquina Sargento Cabral",
     "phone": "2926-548306",
     "offers": [
       "Tradición familiar y oficio de toda la vida: hermanos maestros factureros y pasteleros con más de 30 años de experiencia.",
-      "Abierto de lunes a domingo de 7:00 a 20:30 hs. Todos los medios de pago.",
+      "Abierto de lunes a domingo de 7:00 a 20:30 hs.",
+      "Todos los medios de pago.",
       "20% de reintegro con Cuenta DNI de lunes a viernes."
     ],
     "logo": "assets/logo_original_moka_bakery.jpg"
@@ -566,9 +546,14 @@ window.BUSINESSES = [
     "address": "25 de Febrero 304",
     "phone": "2926-497101",
     "offers": [
-      "Cajón 15 kg de pata muslo $40.000; cajón 20 kg de pollo entero $70.000.",
-      "Caja 6 kg de medallones de merluza $20.400; caja 6 kg de medallones de pollo $29.400.",
-      "Queso cremoso por horma $7.950/kg; papas congeladas x 2 kg $11.200; prepizzas artesanales x 2 $4.500; y muchas ofertas más."
+      "Cajón 15 kg PATA MUSLO + 2 Maples $60.000.",
+      "Cajón 20 kg Pollo entero $70.000.",
+      "Caja 6 kg Medallones de Merluza $20.400.",
+      "Caja 6 kg Medallones de Pollo $29.400.",
+      "Queso Cremoso por horma $7.950 el kilo.",
+      "Papas congeladas x 2 kg $11.200.",
+      "Prepizzas artesanales x 2 $4.500.",
+      "Maple Huevos $4.500 / 2 x $8.000."
     ],
     "logo": "assets/logo_original_distrisua.png"
   },
@@ -586,7 +571,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Kiosco Balcarce",
-    "category": "Alimentos y Bebidas",
+    "category": "Kioscos y Golosinas",
     "address": "Av. Balcarce 794",
     "phone": "2926-401805",
     "offers": [
@@ -595,18 +580,6 @@ window.BUSINESSES = [
       "Servicio de Rapipago."
     ],
     "logo": "assets/logo_kiosco_balcarce.jpg"
-  },
-  {
-    "name": "Granja La Alemana",
-    "category": "Alimentos y Bebidas",
-    "address": "Montevideo 1120, Santa Trinidad",
-    "phone": "2926-469859",
-    "offers": [
-      "2 pollos $21.999; 2 kg de pata muslo $11.999; 2 kg de milanesas $21.999; 1 kg de hamburguesas $14.999.",
-      "Variedad de congelados y productos de almacén.",
-      "Lunes a sábados de 8:30 a 12:30 y de 16:30 a 20:30 hs."
-    ],
-    "logo": "assets/logo_original_granja_la_alemana.jpeg"
   },
   {
     "name": "El Ángel de la Carne",
@@ -626,8 +599,13 @@ window.BUSINESSES = [
     "address": "Ituzaingó 2218, Santa Trinidad",
     "phone": "2926-455249",
     "offers": [
-      "Pata muslo 3 kg $15.000; picada de pollo 2 kg $13.000; 2 pollos $21.000.",
-      "1 pollo + 3 kg de pata muslo $25.000; abierta los domingos a la tarde."
+      "3 kg de Pata Muslo $15.000.",
+      "2 kg de Picada de Pollo $13.000.",
+      "2 Pollos $21.000.",
+      "1 Pollo y 3 kg de Pata Muslo $25.000.",
+      "20 Hamburguesas $12.000.",
+      "Abierto los domingos a la tarde.",
+      "Para las fiestas: arrollados, fiambres primavera y ensalada de frutas."
     ],
     "logo": "assets/logo_original_la_cresta_polleria.jpg"
   },
@@ -645,7 +623,7 @@ window.BUSINESSES = [
   },
   {
     "name": "KiosKito 24/7",
-    "category": "Alimentos y Bebidas",
+    "category": "Kioscos y Golosinas",
     "address": "Av. Alsina 51",
     "phone": "",
     "offers": [
@@ -750,11 +728,13 @@ window.BUSINESSES = [
   },
   {
     "name": "WK Services",
-    "category": "Hogar",
-    "address": "Santa Trinidad",
+    "category": "Servicios",
+    "address": "Av. Alemanes del Volga 4648",
     "phone": "2926-497753",
     "offers": [
-      "Service de lavarropas, secarropas, microondas y pequeños electrodomésticos."
+      "Service de lavarropas, secarropas, microondas y pequeños electrodomésticos.",
+      "10% de descuento mencionando Suárez Ahorra.",
+      "Retiro y entrega a domicilio sin cargo."
     ],
     "logo": "assets/logo_original_wk_services.jpeg"
   },
@@ -776,9 +756,10 @@ window.BUSINESSES = [
     "address": "Fundadores 2569, Santa Trinidad",
     "phone": "2926-452126",
     "offers": [
-      "Productos de limpieza.",
       "Sábados: 10% de descuento en efectivo o transferencia.",
-      "20% de reintegro con Cuenta DNI de lunes a viernes; envíos sin cargo para compras mayores a $15.000. Nuevo ingreso: perlas aromáticas."
+      "20% de reintegro con Cuenta DNI de lunes a viernes.",
+      "Envíos sin cargo para compras mayores a $15.000.",
+      "Nuevo ingreso: perlas aromáticas. Participá de la TÓMBOLA MYL."
     ],
     "logo": "assets/logo_original_m_y_l.png"
   },
@@ -788,8 +769,8 @@ window.BUSINESSES = [
     "address": "Villegas 242",
     "phone": "2926-401177",
     "offers": [
-      "Este mes cumplimos 1 año en nuestro nuevo local: con tu compra participás en un sorteo por 3 órdenes de compra.",
-      "10% de descuento pagando en efectivo, mencionando Suárez Ahorra; 15% de descuento.",
+      "10% de descuento pagando en efectivo, mencionando Suárez Ahorra.",
+      "15% de descuento.",
       "Envíos sin cargo en compras superiores a $10.000."
     ],
     "logo": "assets/logo_pural_correcto.png"
@@ -1143,7 +1124,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Alfajores de la Costa",
-    "category": "Alimentos y Bebidas",
+    "category": "Kioscos y Golosinas",
     "logo": "assets/logo_alfajores_de_la_costa.jpg",
     "address": "San José 3652, San José",
     "phone": "2926456173",
@@ -1155,7 +1136,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Mini Bombi",
-    "category": "Alimentos y Bebidas",
+    "category": "Kioscos y Golosinas",
     "address": "Brandsen 214",
     "phone": "",
     "offers": [
@@ -1257,7 +1238,7 @@ window.BUSINESSES = [
   {
     "logo": "assets/logo_punto_medio.jpg",
     "name": "Punto Medio Polirrubro",
-    "category": "Alimentos y Bebidas",
+    "category": "Kioscos y Golosinas",
     "address": "Las Heras 568",
     "phone": "2926-431375",
     "offers": [
@@ -1274,8 +1255,11 @@ window.BUSINESSES = [
     "phone": "2926-492143",
     "offers": [
       "Alimentos saludables.",
-      "Productos sustentables y cosmética natural.",
-      "Todos los medios de pago; 20% de reintegro con Cuenta DNI de lunes a viernes."
+      "Productos sustentables.",
+      "Cosmética natural.",
+      "Todos los medios de pago.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes.",
+      "3 cuotas sin interés los miércoles, viernes y sábados con VISA y Mastercard de cualquier banco."
     ]
   },
   {
@@ -1384,6 +1368,30 @@ window.BUSINESSES = [
       "Gestoría del automotor.",
       "Transferencias, informes de dominio, patentes e infracciones.",
       "Duplicado de chapas patente, altas y bajas, seguros."
+    ]
+  },
+  {
+    "logo": "assets/logo_fruta_madre_usuario.jpg",
+    "name": "La Fruta Madre",
+    "category": "Alimentos y Bebidas",
+    "address": "Alem esquina Las Heras",
+    "phone": "2926-451422",
+    "offers": [
+      "Frutas y verduras frescas.",
+      "Ofertas semanales.",
+      "Frutillas: el kilo $4.000."
+    ]
+  },
+  {
+    "logo": "assets/logo_dos_puntos_usuario.jpg",
+    "name": "Dos Puntos Mercería",
+    "category": "Hogar",
+    "address": "Salamanca 793",
+    "phone": "2923-538239",
+    "offers": [
+      "Espacio para quienes aman tejer, crear y darle vida a sus ideas.",
+      "Lanas, hilos, agujas, accesorios, artículos de mercería y muchas cositas más.",
+      "Lunes a viernes de 15:00 a 20:00 hs. Sábados de 09:00 a 16:00 hs. Promo hilo de algodón 8/6 madejita x 150 gr: $3.500."
     ]
   }
 ];
