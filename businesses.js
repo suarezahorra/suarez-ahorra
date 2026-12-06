@@ -402,7 +402,7 @@ window.BUSINESSES = [
     "logo": "assets/logo_punto_casero_correcto.jpg"
   },
   {
-    "logo": "assets/logo_original_cafe_de_la_casa.png",
+    "logo": "assets/logo_cafe_de_la_casa_nuevo.jpg",
     "name": "Café de la Casa",
     "category": "Restaurantes, Bares, Rotiserías y Heladerías",
     "address": "Av. Alsina 315",
@@ -1389,7 +1389,8 @@ window.BUSINESSES = [
       "Encontrá toda la línea NATURA.",
       "Peluquería, manicuría, cosmetología y cosmiatría.",
       "Masajes y reflexología; micropigmentación; depilación láser."
-    ]
+    ],
+    "logo": "assets/logo_moon_pro.webp"
   },
   {
     "name": "Mundo Creativo",
@@ -1399,7 +1400,8 @@ window.BUSINESSES = [
     "offers": [
       "En Mundo Creativo encontrarás una gran variedad de juguetes didácticos de madera y de tela, títeres, disfraces, juegos de mesa y muchísimas propuestas para estimular la imaginación, la creatividad y el aprendizaje a través del juego.",
       "Instagram: @csmundocreativo."
-    ]
+    ],
+    "logo": "assets/logo_mundo_creativo.jpg"
   },
   {
     "name": "Mauro Ferreira",
@@ -1413,6 +1415,35 @@ window.BUSINESSES = [
       "Presupuestos sin cargo.",
       "Vamos a domicilio.",
       "Trabajos garantizados."
+    ],
+    "logo": "assets/logo_mauro_ferreira.png"
+  },
+  {
+    "logo": "assets/logo_el_jardin_de_los_abuelos.jpg",
+    "name": "El Jardín de los Abuelos",
+    "category": "Adultos Mayores",
+    "address": "Lamadrid 868",
+    "phone": "2922-433909",
+    "offers": [
+      "Un hogar con cariño y acompañamiento. Porque su bienestar es nuestra prioridad.",
+      "Pensión Transitoria.",
+      "Servicio de Enfermería.",
+      "Servicio de Médico Clínico.",
+      "Servicio Psicológico.",
+      "Atención las 24 hs."
+    ]
+  },
+  {
+    "name": "Cámara de Comercio e Industria de Coronel Suárez",
+    "category": "Instituciones",
+    "address": "Rivadavia 43",
+    "phone": "2926-453137",
+    "website": "https://lacamarasuarez.com.ar/",
+    "logo": "assets/logo_camara_comercio.jpg",
+    "offers": [
+      "Acompañamos el crecimiento del comercio, la industria y las Pymes de nuestra ciudad con una amplia gama de servicios pensados para nuestros socios.",
+      "Nuestros servicios: convenios con Obras Sociales, sellado de contratos comerciales, capacitación, representación, alquiler de salón, bolsa de trabajo, asesoramiento legal, contable, administrativo, impositivo y tecnológico.",
+      "Asociate y sé parte de la Cámara por una pequeña cuota mensual."
     ]
   }
 ];

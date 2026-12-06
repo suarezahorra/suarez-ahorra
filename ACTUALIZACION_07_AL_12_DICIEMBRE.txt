@@ -1,0 +1,17 @@
+ACTUALIZACIÓN DE SUÁREZ AHORRA — GUÍA DEL 07 AL 12 DE DICIEMBRE
+
+Base utilizada: ZIP descargado de GitHub (versión con los cambios de datos más recientes).
+Se incorporaron también los archivos de imagen adicionales que estaban en el ZIP de la semana pasada.
+
+Cambios:
+- Se actualizó el logo principal con el archivo nuevo suministrado.
+- Se actualizó la fecha de la guía.
+- Se agregó el rubro Adultos Mayores.
+- Se incorporó El Jardín de los Abuelos con dirección, teléfono y servicios.
+- Se mantuvo Oficios y los comercios ya incorporados en ese rubro.
+- Se agregó una tarjeta institucional de la Cámara de Comercio e Industria de Coronel Suárez, con logo, dirección, teléfono y enlace al sitio oficial.
+- Se actualizaron los logos de Mauro Ferreira, Moon Pro, Mundo Creativo y Café de la Casa.
+- Se redujo el espacio del botón Teléfonos Útiles y Emergencias sin achicar el texto.
+- Se preservaron las funciones existentes de búsqueda, fichas, favoritos, mapa y ubicación.
+
+Nota: revisar visualmente la publicación en GitHub Pages después de subir los archivos.
