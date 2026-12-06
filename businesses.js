@@ -121,18 +121,6 @@ window.BUSINESSES = [
     ]
   },
   {
-    "logo": "assets/logo_original_iv_n_hoffman.png",
-    "name": "Iván Hoffman",
-    "category": "Cuidado Personal",
-    "address": "",
-    "phone": "2926516613",
-    "offers": [
-      "Masoterapeuta, matrícula profesional A302.",
-      "Masajes descontracturantes, electroestimulación, lesiones deportivas, kinesioterapia y cupping.",
-      "Atención en hospitales, clínicas y geriátricos."
-    ]
-  },
-  {
     "logo": "assets/logo_original_el_triunfo_shop.jpeg",
     "name": "El Triunfo Shop",
     "category": "Deportes",
@@ -234,9 +222,9 @@ window.BUSINESSES = [
     "address": "Mitre 1615; Av. Alemanes del Volga 1009, Santa María",
     "phone": "2926454362",
     "offers": [
-      "Indumentaria ambos sexos y prendas importadas de Italia.",
-      "Jeans $35.000; buzos desde $20.000; remeras $10.000; sweaters $20.000; camisas $18.000; pantalón sastrero $20.000.",
-      "30% OFF por pagos en efectivo."
+      "Indumentaria para ambos sexos; prendas importadas de Italia.",
+      "Short $25.000; remeras $10.000; vestidos $20.000; jeans $35.000.",
+      "30% OFF abonando en efectivo."
     ],
     "logo": "assets/logo_original_bora_bora.jpeg"
   },
@@ -269,7 +257,8 @@ window.BUSINESSES = [
     "address": "Av. Casey 872",
     "phone": "2926-412976",
     "offers": [
-      "Liquidación total de temporada invierno: 15% de descuento.",
+      "Remeras Catalina de la Cruz $12.000.",
+      "Sale temporada invierno: 15% de descuento.",
       "Pasá a ver lo que tenemos para vos."
     ],
     "logo": "assets/logo_original_elise_boutique.jpeg"
@@ -292,9 +281,10 @@ window.BUSINESSES = [
     "address": "Los Patos 961",
     "phone": "",
     "offers": [
-      "Zapatillas importadas; lunes a viernes 20% reintegro Cuenta DNI.",
-      "Todos los días 3 cuotas sin interés Banco Provincia adherido a Cuenta DNI.",
-      "Elebar 25% ahorro y 9 cuotas sin interés."
+      "Zapatillas importadas.",
+      "Lunes a viernes: 20% de reintegro abonando con Cuenta DNI.",
+      "Viernes y sábados: 10% de ahorro y 4 o 6 cuotas sin interés con tarjetas Banco Provincia.",
+      "ELEBAR: 3 o 5 cuotas sin interés."
     ],
     "logo": "assets/logo_moda_urbana_correcto.jpg"
   },
@@ -316,10 +306,8 @@ window.BUSINESSES = [
     "address": "Las Heras 97",
     "phone": "2926-462313",
     "offers": [
-      "¡Chicas! Llegaron las novedades de verano.",
-      "Conjuntos sastreros, camisas, blusas, cintos, vestidos y monos.",
+      "¡Nuevos ingresos! Vestidos, monos, palazos, cintos, conjuntos sastreros y más.",
       "Miércoles, viernes y sábados: 3 cuotas sin interés a precio de efectivo.",
-      "3 y 6 cuotas con VISA o Mastercard bancarias.",
       "Prendas desde $10.000."
     ],
     "logo": "assets/logo_lunea_correcto.jpg"
@@ -463,16 +451,16 @@ window.BUSINESSES = [
     "name": "SB de Luis Verdugo",
     "category": "Servicios",
     "address": "",
-    "phone": "2926403253",
+    "phone": "2926-403253",
     "offers": [
       "Fletes, mudanzas, remolques y auxilios las 24 hs.",
-      "Agendá tu número: 2926-403253."
+      "Agendá nuestro número: 2926-403253."
     ]
   },
   {
     "logo": "assets/logo_original_verde_trinidad.png",
     "name": "Verde Trinidad",
-    "category": "Servicios",
+    "category": "Oficios",
     "address": "Santa Trinidad y zona",
     "phone": "2926453496",
     "offers": [
@@ -486,7 +474,7 @@ window.BUSINESSES = [
     "name": "DEMO Express",
     "category": "Servicios",
     "address": "",
-    "phone": "2923679853",
+    "phone": "2923-679853",
     "offers": [
       "Servicio de comisiones a Capital y GBA.",
       "Retiro y entrega de encomiendas; retiro de mercadería y retiros en Flores.",
@@ -662,9 +650,11 @@ window.BUSINESSES = [
     "address": "Av. San Martín 218",
     "phone": "2926-409706",
     "offers": [
-      "Este mes cumplimos 30 años acompañándote.",
-      "Martes y sábados: ruleta con descuentos en perfumería y regalos sorpresa.",
-      "Con tu compra en perfumería te llevás un cupón para participar del sorteo por $5.000.000 el 27 de noviembre."
+      "Hasta 50% de descuento en productos seleccionados de perfumería.",
+      "3 cuotas sin interés en LIDHERMA.",
+      "10% de descuento en perfumes los martes, jueves y sábados.",
+      "Descuentos en nebulizadores, balanzas y oxímetros.",
+      "30% de descuento en lentes con graduación."
     ],
     "logo": "assets/logo_original_farmacia_g_mez.jpeg"
   },
@@ -728,7 +718,7 @@ window.BUSINESSES = [
   },
   {
     "name": "WK Services",
-    "category": "Servicios",
+    "category": "Oficios",
     "address": "Av. Alemanes del Volga 4648",
     "phone": "2926-497753",
     "offers": [
@@ -771,19 +761,10 @@ window.BUSINESSES = [
     "offers": [
       "10% de descuento pagando en efectivo, mencionando Suárez Ahorra.",
       "15% de descuento.",
-      "Envíos sin cargo en compras superiores a $10.000."
+      "Envíos sin cargo en compras superiores a $10.000.",
+      "Ingresos de productos nuevos: limpia tapizados, sulfato de cobre para tu piscina, amonio cuaternario para eliminar manchas de humedad en paredes, percarbonato 100% puro y esferas anti sarro."
     ],
     "logo": "assets/logo_pural_correcto.png"
-  },
-  {
-    "name": "Linda Bazar",
-    "category": "Hogar",
-    "address": "",
-    "phone": "2926-455578",
-    "offers": [
-      "Vajilla, juegos de copas y cubiertos, accesorios de cocina y bazar."
-    ],
-    "logo": "assets/logo_original_linda_bazar.jpeg"
   },
   {
     "name": "Taller Protegido Coronel Suárez",
@@ -798,7 +779,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Refrigeración Beriain",
-    "category": "Servicios",
+    "category": "Oficios",
     "address": "",
     "phone": "2926-466664",
     "offers": [
@@ -997,20 +978,23 @@ window.BUSINESSES = [
   {
     "name": "Cobro Express / Andreani",
     "category": "Servicios",
-    "address": "Av. Casey 872",
+    "address": "Elise, Av. Casey 872",
     "phone": "2926-412976",
     "offers": [
-      "Cobro de facturas y recepción/despacho de paquetería."
+      "COBRO EXPRESS: aboná todas tus facturas de servicios e impuestos.",
+      "Servicio de paquetería ANDREANI.",
+      "Lunes a sábados de 8:00 a 12:30 y de 15:30 a 20:00 hs."
     ],
     "logo": "assets/logo_cobro_andreani.png"
   },
   {
     "name": "Rapipago",
     "category": "Servicios",
-    "address": "Av. Balcarce 794",
+    "address": "Kiosco Balcarce, Av. Balcarce 794",
     "phone": "2926-401805",
     "offers": [
-      "Pago de facturas de servicios e impuestos; funciona en Kiosco Balcarce."
+      "Aboná todas tus facturas de servicios e impuestos.",
+      "Lunes a sábados de 6:30 a 20:00 hs."
     ],
     "logo": "assets/logo_original_rapipago.png"
   },
@@ -1028,7 +1012,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Bora Bora Home",
-    "category": "Hogar",
+    "category": "Joyerías, Relojerías y Regalerías",
     "address": "Av. Alemanes del Volga 1009, Santa María",
     "phone": "",
     "offers": [
@@ -1202,7 +1186,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Perfosuar",
-    "category": "Servicios",
+    "category": "Oficios",
     "address": "",
     "phone": "2926-413421",
     "offers": [
@@ -1391,7 +1375,44 @@ window.BUSINESSES = [
     "offers": [
       "Espacio para quienes aman tejer, crear y darle vida a sus ideas.",
       "Lanas, hilos, agujas, accesorios, artículos de mercería y muchas cositas más.",
-      "Lunes a viernes de 15:00 a 20:00 hs. Sábados de 09:00 a 16:00 hs. Promo hilo de algodón 8/6 madejita x 150 gr: $3.500."
+      "Lunes a viernes de 15:00 a 20:00 hs. Sábados de 09:00 a 16:00 hs.",
+      "CORDON SOFT 100% ALGODÓN: $5.000 el ovillo de 150 gr."
+    ]
+  },
+  {
+    "name": "Moon Pro",
+    "category": "Cuidado Personal",
+    "address": "Lamadrid 1295",
+    "phone": "291-4754348",
+    "offers": [
+      "Te invitamos a conocer Moon Pro, un espacio integral dedicado a la belleza, el cuidado personal y el bienestar.",
+      "Encontrá toda la línea NATURA.",
+      "Peluquería, manicuría, cosmetología y cosmiatría.",
+      "Masajes y reflexología; micropigmentación; depilación láser."
+    ]
+  },
+  {
+    "name": "Mundo Creativo",
+    "category": "Librerías, Jugueterías y Cotillón",
+    "address": "Salta y Juramento",
+    "phone": "2926-497364",
+    "offers": [
+      "En Mundo Creativo encontrarás una gran variedad de juguetes didácticos de madera y de tela, títeres, disfraces, juegos de mesa y muchísimas propuestas para estimular la imaginación, la creatividad y el aprendizaje a través del juego.",
+      "Instagram: @csmundocreativo."
+    ]
+  },
+  {
+    "name": "Mauro Ferreira",
+    "category": "Oficios",
+    "subtitle": "Carpintería y Herrería",
+    "address": "Solís 1710, Santa Trinidad",
+    "phone": "2923-460070",
+    "offers": [
+      "Excelencia y responsabilidad.",
+      "Trabajos a medida.",
+      "Presupuestos sin cargo.",
+      "Vamos a domicilio.",
+      "Trabajos garantizados."
     ]
   }
 ];
