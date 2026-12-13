@@ -198,10 +198,12 @@ window.BUSINESSES = [
     "address": "Sarmiento 260",
     "phone": "2926418135",
     "offers": [
-      "Llegaron los trajes de baño para la temporada.",
-      "Pijamas juveniles $10.000; pijamas dama $30.000; camisones $15.000; musculosas $15.000.",
-      "Corpiños Sweet Victorian 2x1; abonando en efectivo 10% de descuento; de lunes a viernes 20% de reintegro con Cuenta DNI.",
-      "Horario: 9:00 a 13:00."
+      "Pijamas niños $25.000; pijamas juveniles $10.000; pijamas dama $30.000.",
+      "Camisones $15.000; musculosas $15.000.",
+      "Corpiños Sweet Victorian 2x1.",
+      "Abonando en efectivo, 10% de descuento.",
+      "De lunes a viernes, 20% de reintegro con Cuenta DNI.",
+      "Horario: de 9:00 a 13:00 hs."
     ],
     "logo": "assets/logo_intima_usuario.png"
   },
