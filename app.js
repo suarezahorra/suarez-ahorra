@@ -13,7 +13,7 @@ async function fetchMapJson(url,timeoutMs=12000){const controller=new AbortContr
 const ARCGIS_API_KEY = String(window.SA_ARCGIS_API_KEY || "");
 async function geocodeBusiness(i,b){
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717'))return {lat:-37.488414343261,lon:-61.925782119008};
- const cacheKey='sa-map-geocode-v17-'+i;
+ const cacheKey='sa-map-geocode-v18-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
  const rawAddress=String(b.address||'').split(';')[0].trim();
  if(!rawAddress||/^coronel su[aá]rez$/i.test(rawAddress))throw Error('La dirección no indica una calle y altura.');
