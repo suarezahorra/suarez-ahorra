@@ -16,19 +16,27 @@ async function geocodeBusiness(i,b){
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717')){
   return {lat:-37.488414343261,lon:-61.925782119008};
  }
- const cacheKey='sa-map-geocode-v10-'+i;
+ const cacheKey='sa-map-geocode-v11-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
  if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
- const address=String(b.address||'').trim()+', Coronel Suárez, Buenos Aires, Argentina';
- const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'1',forStorage:'false'});
- const data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),12000);
- if(data.error)throw Error(data.error.message||'ArcGIS no autorizó la consulta');
- const c=(data.candidates||[])[0];
- if(!c||!c.location||c.score<90)throw Error('No hay una coincidencia suficientemente precisa');
- const type=String(c.attributes?.Addr_type||'');
- if(!['PointAddress','SubAddress','StreetAddress','StreetInt'].includes(type))throw Error('ArcGIS encontró solamente una calle o una zona, no una dirección suficientemente precisa');
- const coords={lat:Number(c.location.y),lon:Number(c.location.x)};
- if(!Number.isFinite(coords.lat)||!Number.isFinite(coords.lon)||coords.lat<-37.75||coords.lat>-37.15||coords.lon<-62.45||coords.lon>-61.35)throw Error('La ubicación encontrada está fuera de la zona de Coronel Suárez');
+ // Si el comercio tiene varias sucursales, ubicar al menos la primera dirección.
+ const rawAddress=String(b.address||'').split(';')[0].trim();
+ // ArcGIS reconoce mejor las intersecciones con el separador "&" que con "esquina" o "y".
+ const normalizedAddress=rawAddress.replace(/\\s+esquina\\s+/ig,' & ').replace(/\\s+y\\s+/ig,' & ');
+ const queries=[normalizedAddress,rawAddress].filter((q,n,a)=>q&&a.indexOf(q)===n);
+ let coords=null,lastError='No hay una coincidencia suficientemente precisa';
+ for(const q of queries){
+  const address=q+', Coronel Suárez, Buenos Aires, Argentina';
+  const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'3',forStorage:'false',countryCode:'ARG'});
+  const data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),12000);
+  if(data.error){lastError=data.error.message||'ArcGIS no autorizó la consulta';continue;}
+  const c=(data.candidates||[]).find(x=>x.location&&x.score>=85&&['PointAddress','SubAddress','StreetAddress','StreetInt'].includes(String(x.attributes?.Addr_type||'')));
+  if(!c){lastError='No se encontró una dirección o intersección suficientemente precisa';continue;}
+  const found={lat:Number(c.location.y),lon:Number(c.location.x)};
+  if(!Number.isFinite(found.lat)||!Number.isFinite(found.lon)||found.lat<-37.75||found.lat>-37.15||found.lon<-62.45||found.lon>-61.35){lastError='La ubicación encontrada está fuera de la zona de Coronel Suárez';continue;}
+  coords=found;break;
+ }
+ if(!coords)throw Error(lastError);
  localStorage.setItem(cacheKey,JSON.stringify(coords));
  return coords;
 }
