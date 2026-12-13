@@ -18,9 +18,9 @@ window.BUSINESSES = [
     "address": "Av. San Martín esquina 12 de Octubre",
     "phone": "2926469313",
     "offers": [
-      "Queso Sardo $13.200/kg llevando media horma; cuartirolo $8.900/kg llevando media horma.",
-      "2 pizzas $11.800; pechugas 2 kg $22.000; milanesas 2 kg $17.800 y muchas ofertas más.",
-      "20% de reintegro con Cuenta DNI de lunes a viernes; lunes, miércoles, viernes y sábados 25% de descuento en un pago Banco La Pampa (tope $25.000 semanal)."
+      "Queso Sardo $13.200/kg llevando media horma; queso cremoso $9.700/kg llevando media horma.",
+      "2 pizzas $11.800; pechugas 2 kg $22.000; pechugas, alitas, milanesas y hamburguesas con ofertas especiales.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes; lunes, miércoles y sábados 25% de descuento en un pago con Banco La Pampa (tope $25.000 de reintegro semanal)."
     ]
   },
   {
@@ -42,9 +42,10 @@ window.BUSINESSES = [
     "address": "Villegas 176",
     "phone": "2926409906",
     "offers": [
-      "20% de descuento Carb Blocker x 60 comprimidos.",
-      "Productos para diabéticos, sin TACC y veganos; productos integrales listos para consumir.",
-      "Tartas, burritos, buñuelos, milanesas rellenas de verdura y queso, empanadas, tartas y pizzas, medialunas, budines y alfajores sin TACC. Para veganos: chorizos, hamburguesas, nuggets y salchichas."
+      "Bandejas de confituras; pan dulce y budines sin TACC y sin azúcar.",
+      "Productos para diabéticos, sin TACC y veganos.",
+      "Productos integrales listos para consumir: tartas, burritos, buñuelos, empanadas, tartas y pizzas, medialunas, chorizos, hamburguesas, quesos, leche y yogures aptos veganos.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes."
     ]
   },
   {
@@ -66,8 +67,8 @@ window.BUSINESSES = [
     "address": "Av. Alemanes del Volga 2717, Santa Trinidad",
     "phone": "2926-465749",
     "offers": [
-      "3 kg de pata muslo $15.900; 2 kg de milanesas $23.000.",
-      "Llevate 2 kg de pata muslo + 1 kg de alitas + 1 kg de medallones + 1 kg de milanesas por $40.000.",
+      "2 kg de milanesas de carne $24.000; 2 kg de chorizos $19.999; 2 kg de pata muslo $13.999.",
+      "2 kg de alitas $6.000; 2 maples de huevos $10.000; 3 kg de milanesas de pollo $30.000; 1 kg de pulpa de cerdo $8.999.",
       "20% de reintegro con Cuenta DNI de lunes a viernes."
     ]
   },
@@ -102,8 +103,8 @@ window.BUSINESSES = [
     "address": "R. Argentina 1244",
     "phone": "2926478218",
     "offers": [
-      "3 kg de pata muslo $12.999; 2 pollos enteros $25.300; 2 kg de milanesas de carne o pollo $18.500.",
-      "2 kg de aguja $19.990; asado $17.000/kg; vacío $20.000/kg; y muchas ofertas más.",
+      "3 kg de pata muslo $14.000; 2 kg de milanesas de carne o pollo $22.500; 2 kg de chorizos $19.500.",
+      "Bife ancho o angosto $18.000/kg; vacío $21.000/kg; bondiola $12.500/kg y muchas ofertas más.",
       "20% de reintegro con Cuenta DNI de lunes a viernes."
     ],
     "subtitle": "Pollería y Carnicería"
@@ -258,8 +259,7 @@ window.BUSINESSES = [
     "phone": "2926-412976",
     "offers": [
       "Remeras Catalina de la Cruz $12.000.",
-      "Sale temporada invierno: 15% de descuento.",
-      "Pasá a ver lo que tenemos para vos."
+      "Ofertas increíbles para las fiestas. Pasá a ver lo que tenemos para vos."
     ],
     "logo": "assets/logo_original_elise_boutique.jpeg"
   },
@@ -294,9 +294,10 @@ window.BUSINESSES = [
     "address": "French 4371, Pueblo San José",
     "phone": "2926470748",
     "offers": [
-      "Indumentaria urbana para teens y preteens; talles 12 al 18 y S-M de adulto.",
+      "Indumentaria urbana para Teens y PreTeens, talles 12 al 18 y S-M de adulto.",
       "Venta online en Instagram: @chill.indumentaria. WhatsApp: 2926-470748.",
-      "Promo primavera: 15% OFF en remeras clásicas, oversize y boxy; 10% OFF comprando 2 prendas en un pago."
+      "Promo primavera: 15% OFF en remeras clásicas, oversize y Boxy; 10% OFF comprando 2 prendas en un pago.",
+      "15% OFF en la Feria Suárez Ahorra."
     ],
     "logo": "assets/logo_chill_correcto.jpg"
   },
@@ -396,8 +397,9 @@ window.BUSINESSES = [
     "address": "Pueyrredón 2572, Santa Trinidad",
     "phone": "2926419286 / 476244",
     "offers": [
-      "Sorrentinos $8.000 la docena; pastel de papas $15.000; canelones $15.000.",
-      "Lasaña $12.000; ñoquis $6.000/kg; fideos frescos $5.000/kg."
+      "Comidas caseras hechas con los mejores ingredientes.",
+      "Tomamos pedidos para Navidad hasta el 22/12.",
+      "Vitel Toné, torre de panqueques y muchas exquisiteces más."
     ],
     "logo": "assets/logo_punto_casero_correcto.jpg"
   },
@@ -466,7 +468,7 @@ window.BUSINESSES = [
     "offers": [
       "Responsabilidad y prolijidad: corte de pasto, limpieza de patios y terrenos.",
       "Mantenimiento general en Santa Trinidad y zona.",
-      "Presupuestos sin cargo; descuentos para jubilados y nuevos clientes."
+      "Promo diciembre: 2 cortes por mes (dependiendo de las dimensiones del terreno) $40.000."
     ]
   },
   {
@@ -499,7 +501,8 @@ window.BUSINESSES = [
     "phone": "2926458886",
     "offers": [
       "Gestoría del automotor: transferencias, informes de dominio, patentes e infracciones.",
-      "Formularios 08, 02, 12 y más; asesoramiento sin cargo; consultas por WhatsApp."
+      "Formularios 08, 02, 12 y más; asesoramiento sin cargo; consultas por WhatsApp.",
+      "Promoción: 30% de descuento en honorarios."
     ],
     "logo": "assets/logo_original_ev.png"
   },
@@ -510,7 +513,7 @@ window.BUSINESSES = [
     "phone": "2926-463661",
     "offers": [
       "2 kg de milanesas de carne $25.000; 2 kg de chorizos $20.000; 2 kg de picada $20.000.",
-      "2 maples de huevos $12.000; 2 kg de milanesas de pollo $22.000; cortes de cerdo $8.000/kg.",
+      "2 maples de huevos $12.000; 2 kg de milanesas de pollo $25.000; todos los cortes de cerdo $8.000/kg. Tenemos cordero.",
       "20% de reintegro con Cuenta DNI de lunes a viernes."
     ],
     "logo": "assets/logo_original_carniceria_abigail.jpg"
@@ -551,9 +554,9 @@ window.BUSINESSES = [
     "address": "Av. Casey esquina Urquiza",
     "phone": "2926-515221",
     "offers": [
-      "Carne picada 3 kg + 1 maple $29.999; milanesas de carne 3 kg $30.000.",
-      "Todos los cortes de cerdo $9.999/kg; pata muslo 3 kg $14.999; hamburguesas 2 kg $21.999.",
-      "10% de descuento en efectivo; 20% de reintegro con Cuenta DNI de lunes a viernes."
+      "Arrollado de pollo por kg $17.300 (por encargo); 2 kg de cuadrada $30.000; peceto $23.500/kg.",
+      "Lengua $13.999/kg; bola de lomo 2 kg $30.000; puchero 2 kg $18.000.",
+      "10% de descuento pagando en efectivo; 20% de reintegro con Cuenta DNI de lunes a viernes."
     ],
     "logo": "assets/logo_original_frigor_fico_las_cu_adas.jpeg"
   },
@@ -575,9 +578,9 @@ window.BUSINESSES = [
     "address": "Sixto Rodríguez 1241",
     "phone": "2926-542380",
     "offers": [
-      "Paleta, chingolo, falda o bife ancho $15.990/kg.",
-      "Asado, vacío, peceto, nalga, colita de cuadril o tapa de nalga $19.900/kg; cuadrada o bola de lomo $17.900/kg.",
-      "20% de reintegro con Cuenta DNI de lunes a viernes; 25% de descuento con Banco La Pampa (tope $25.000 de reintegro semanal)."
+      "Paleta $15.990/kg; tapa parrillera $15.990/kg; aguja $8.950/kg; pulpa de cerdo $8.000/kg.",
+      "2 kg de chorizos $14.000. Combo: 1 kg de chorizos + 10 hamburguesas + 1 kg de picada $32.900.",
+      "20% de reintegro con Cuenta DNI lunes, martes, miércoles, viernes y sábados; 25% de descuento en un pago con Banco La Pampa (tope $25.000 de reintegro semanal)."
     ],
     "logo": "assets/logo_original_el_ngel_de_la_carne.jpeg"
   },
@@ -587,13 +590,9 @@ window.BUSINESSES = [
     "address": "Ituzaingó 2218, Santa Trinidad",
     "phone": "2926-455249",
     "offers": [
-      "3 kg de Pata Muslo $15.000.",
-      "2 kg de Picada de Pollo $13.000.",
-      "2 Pollos $21.000.",
-      "1 Pollo y 3 kg de Pata Muslo $25.000.",
-      "20 Hamburguesas $12.000.",
-      "Abierto los domingos a la tarde.",
-      "Para las fiestas: arrollados, fiambres primavera y ensalada de frutas."
+      "3 kg de pata muslo $15.000; 2 kg de picada de pollo $13.000; 1 pollo $12.500.",
+      "1 pollo + 3 kg de pata muslo $25.000; 20 hamburguesas $12.000 y muchas ofertas más.",
+      "Abierto los domingos por la tarde. Para las fiestas: arrollados, fiambres primavera y ensalada de frutas."
     ],
     "logo": "assets/logo_original_la_cresta_polleria.jpg"
   },
@@ -603,9 +602,9 @@ window.BUSINESSES = [
     "address": "17 de Agosto 223",
     "phone": "2926-516510",
     "offers": [
-      "2 kg de pata muslo $11.000; 3 kg $15.000; 1 kg de milanesas de pechuga $11.000; 2 kg de alitas $8.000.",
-      "20% de reintegro con Cuenta DNI de lunes a viernes.",
-      "Aceptamos todos los medios de pago."
+      "Se pueden encargar arrollados de 1 o 2 kg para las fiestas.",
+      "2 kg de pata muslo $11.000; 3 kg de pata muslo $15.000; 1 kg de milanesas de pechuga $11.000; 3 kg de alitas $9.000.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes. Aceptamos todos los medios de pago."
     ],
     "logo": "assets/logo_original_pehuenia_poller_a.jpeg"
   },
@@ -815,7 +814,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Schnegelberger",
-    "category": "Joyerías, Relojerías y Regalerías",
+    "category": "Joyerías y Relojerías",
     "address": "Garibaldi 274",
     "phone": "2926-404473",
     "offers": [
@@ -826,36 +825,38 @@ window.BUSINESSES = [
     "logo": "assets/logo_schnegelberger_correcto.jpg"
   },
   {
-    "name": "Pétalos Deco 62",
-    "category": "Joyerías, Relojerías y Regalerías",
+    "name": "Pétalos Deco",
+    "category": "Regalerías y Decoración",
     "address": "Av. Balcarce 820",
     "phone": "2926-460469",
     "offers": [
       "Regalería, aromas y detalles para transformar tus espacios.",
-      "Almohadones en oferta: el juego solo $30.000; cortinas, caminos de mesa, bandejas y perfuminas.",
-      "Forma de pago: efectivo o transferencia."
+      "Todos los almohadones en oferta: el juego solo $30.000.",
+      "Cortinas de baño, caminos de mesa, bandejas, perfuminas y mucho más. Forma de pago: efectivo o transferencia. Desde esta semana agregamos artículos escolares."
     ],
     "logo": "assets/logo_petalos_correcto.jpg"
   },
   {
     "name": "Para Siempre",
-    "category": "Joyerías, Relojerías y Regalerías",
+    "category": "Regalerías y Decoración",
     "address": "Belgrano 1927",
     "phone": "2926-517763",
     "offers": [
-      "Regalos para siempre. Promo aromas $23.500; auriculares $12.000; vasos Quencher $25.000.",
-      "Mates imperiales + bombilla $35.000; termos media manija $20.000.",
-      "Regalos para bebés, ajuares, niditos y almohadones de amamantar. Aceptamos todas las tarjetas y Mercado Pago."
+      "Los regalos más lindos están en PARA SIEMPRE.",
+      "Promo aromas $23.500; auriculares $12.000; vasos Quencher $25.000; mates imperiales + bombilla $35.000; termos media manija $20.000.",
+      "Regalos para bebés: alhajeros, niditos y almohadones de amamantar. Aceptamos todas las tarjetas y Mercado Pago."
     ],
     "logo": "assets/logo_para_siempre_correcto.jpg"
   },
   {
     "name": "Sol y Luna",
-    "category": "Joyerías, Relojerías y Regalerías",
+    "category": "Regalerías y Decoración",
     "address": "Brandsen 375",
     "phone": "2926-414423",
     "offers": [
-      "Tienda holística: sahumerios, cuarzos, piedras energéticas, cristales y obeliscos."
+      "Sahumerios y sahumadores; cuarzos y piedras energéticas; cristales, drusas y obeliscos; buditas y figuras para decorar tu espacio.",
+      "Un espacio para descubrir, sentir y elegir lo que vibra con vos.",
+      "Medios de pago: efectivo, débito, crédito y transferencia."
     ],
     "logo": "assets/logo_sol_y_luna_correcto.png"
   },
@@ -866,8 +867,8 @@ window.BUSINESSES = [
     "phone": "2926-417627",
     "offers": [
       "Agendas, planificadores y almanaques 2027.",
-      "Llegó el cotillón para comuniones y fiestas; todo el cotillón para Navidad.",
-      "De lunes a viernes: 20% de reintegro con Cuenta DNI; 10% de reintegro en 4 o 6 cuotas sin interés con tarjetas de crédito Banco Provincia."
+      "Todo el cotillón para decorar la Navidad y variedad de juguetes para Papá Noel.",
+      "20% de reintegro con Cuenta DNI de lunes a viernes; 10% de reintegro en 4 o 6 cuotas sin interés con tarjetas de crédito Banco Provincia, todos los días."
     ],
     "logo": "assets/logo_la_esquina.png"
   },
@@ -1012,7 +1013,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Bora Bora Home",
-    "category": "Joyerías, Relojerías y Regalerías",
+    "category": "Regalerías y Decoración",
     "address": "Av. Alemanes del Volga 1009, Santa María",
     "phone": "",
     "offers": [
@@ -1144,8 +1145,9 @@ window.BUSINESSES = [
     "address": "Av. S. Rodríguez 466",
     "phone": "2926-516607",
     "offers": [
-      "3 kg de pata muslo $15.900; 2 kg de milanesas $23.000.",
-      "Combo: 2 kg de pata muslo + 1 kg de alitas + 1 kg de medallones + 1 kg de milanesas por $40.000.",
+      "Tomamos pedidos de pollos arrollados.",
+      "3 kg de pata muslo $15.900; 2 kg de milanesas $23.000; 2 kg de alitas $7.500.",
+      "1 kg de milanesas + 1 kg de medallones $21.000; 2 kg de milanesas + 1 ensalada $28.000.",
       "20% de reintegro con Cuenta DNI de lunes a viernes."
     ],
     "logo": "assets/logo_polleria_sixto.jpg"
@@ -1226,9 +1228,9 @@ window.BUSINESSES = [
     "address": "Las Heras 568",
     "phone": "2926-431375",
     "offers": [
-      "Golosinas y bebidas.",
-      "Artículos de librería y productos de almacén.",
-      "A pasitos de Plaza Lainez; abierto todos los días de 08:00 a 23:00 hs."
+      "Golosinas, bebidas, artículos de librería y productos de almacén.",
+      "Incorporamos productos congelados: papas, milanesas, medallones, carré y más. Picadas y bebidas frías.",
+      "A pasitos de Plaza Lainez. Abierto todos los días de 08:00 a 23:00 hs."
     ]
   },
   {
@@ -1444,6 +1446,35 @@ window.BUSINESSES = [
       "Acompañamos el crecimiento del comercio, la industria y las Pymes de nuestra ciudad con una amplia gama de servicios pensados para nuestros socios.",
       "Nuestros servicios: convenios con Obras Sociales, sellado de contratos comerciales, capacitación, representación, alquiler de salón, bolsa de trabajo, asesoramiento legal, contable, administrativo, impositivo y tecnológico.",
       "Asociate y sé parte de la Cámara por una pequeña cuota mensual."
+    ]
+  },
+  {
+    "name": "Artesanías Velvet",
+    "category": "Regalerías y Decoración",
+    "address": "Sixto Rodríguez 834",
+    "phone": "2926-407949",
+    "offers": [
+      "Detalles que destacan en artesanías: yeso y madera, velas y preciosuras para regalar."
+    ]
+  },
+  {
+    "name": "Salve Regina",
+    "category": "Regalerías y Decoración",
+    "address": "República del Perú 1999",
+    "phone": "2926-403325",
+    "offers": [
+      "Collares, pulseras, bolsos y detalles que acompañan y llegan al corazón.",
+      "Regalar Salve Regina es compartir un mensaje de fe, amor y esperanza."
+    ]
+  },
+  {
+    "name": "Chapas Bravas",
+    "category": "Regalerías y Decoración",
+    "address": "Isla Soledad 650",
+    "phone": "2926-409282",
+    "offers": [
+      "Diseño, estilo y actitud.",
+      "Chapas personalizadas; chapas retro: autos, deportes, motos y almacén."
     ]
   }
 ];
