@@ -19,7 +19,7 @@ window.BUSINESSES = [
     "phone": "2926469313",
     "offers": [
       "Queso Sardo $13.200/kg llevando media horma; queso cremoso $9.700/kg llevando media horma.",
-      "2 pizzas $11.800; pechugas 2 kg $22.000; pechugas, alitas, milanesas y hamburguesas con ofertas especiales.",
+      "2 pizzas $11.800; pechugas 2 kg $22.000; alitas 3 kg $10.800; milanesas 2 kg $18.500; hamburguesas de pollo 3 kg $21.000.",
       "20% de reintegro con Cuenta DNI de lunes a viernes; lunes, miércoles y sábados 25% de descuento en un pago con Banco La Pampa (tope $25.000 de reintegro semanal)."
     ]
   },
@@ -513,7 +513,7 @@ window.BUSINESSES = [
     "phone": "2926-463661",
     "offers": [
       "2 kg de milanesas de carne $25.000; 2 kg de chorizos $20.000; 2 kg de picada $20.000.",
-      "2 maples de huevos $12.000; 2 kg de milanesas de pollo $25.000; todos los cortes de cerdo $8.000/kg. Tenemos cordero.",
+      "2 maples de huevos $12.000; 2 kg de milanesas de pollo $25.000; todos los cortes de cerdo $8.000. Tenemos cordero.",
       "20% de reintegro con Cuenta DNI de lunes a viernes."
     ],
     "logo": "assets/logo_original_carniceria_abigail.jpg"
@@ -1363,9 +1363,8 @@ window.BUSINESSES = [
     "address": "Alem esquina Las Heras",
     "phone": "2926-451422",
     "offers": [
-      "Frutas y verduras frescas.",
-      "Ofertas semanales.",
-      "Frutillas: el kilo $4.000."
+      "Frutas y verduras frescas. Ofertas semanales.",
+      "Frutillas $4.000 el kilo; cerezas $7.900 el kilo."
     ]
   },
   {
