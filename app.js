@@ -13,17 +13,18 @@ async function fetchMapJson(url,timeoutMs=12000){const controller=new AbortContr
 const ARCGIS_API_KEY = String(window.SA_ARCGIS_API_KEY || "");
 async function geocodeBusiness(i,b){
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717'))return {lat:-37.488414343261,lon:-61.925782119008};
- const cacheKey='sa-map-geocode-v15-'+i;
+ const cacheKey='sa-map-geocode-v16-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
  const rawAddress=String(b.address||'').split(';')[0].trim();
  if(!rawAddress||/^coronel su[aá]rez$/i.test(rawAddress))throw Error('La dirección no indica una calle y altura.');
  if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
  const locality=/santa trinidad/i.test(rawAddress)?'Santa Trinidad, Coronel Suárez':'Coronel Suárez';
+ const expandedAddress=rawAddress.replace(/^R\.\s*Argentina\b/i,'República Argentina');
  const variants=[
-  rawAddress.replace(/\s+esquina\s+/ig,' & '),
-  rawAddress.replace(/\s+esquina\s+/ig,' y '),
-  rawAddress.replace(/\s+y\s+/ig,' & '),
-  rawAddress
+  expandedAddress.replace(/\s+esquina\s+/ig,' & '),
+  expandedAddress.replace(/\s+esquina\s+/ig,' y '),
+  expandedAddress.replace(/\s+y\s+/ig,' & '),
+  expandedAddress
  ].map(x=>x.trim()).filter((x,n,a)=>x&&a.indexOf(x)===n);
  let coords=null,lastError='No se encontró una dirección suficientemente precisa';
  // ArcGIS: probar primero la dirección original y sus variantes con localidad explícita.
