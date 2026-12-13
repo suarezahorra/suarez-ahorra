@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prueba de geocodificación - Suárez Ahorra</title>
+<style>
+body{font:16px system-ui,sans-serif;max-width:680px;margin:32px auto;padding:0 18px;color:#20242a}
+h1{font-size:1.45rem}label{display:block;margin:18px 0 6px;font-weight:600}
+input{box-sizing:border-box;width:100%;padding:12px;border:1px solid #aaa;border-radius:8px;font:inherit}
+button{margin-top:16px;padding:12px 18px;border:0;border-radius:8px;background:#1769aa;color:white;font-weight:600;font-size:1rem}
+#result{margin-top:20px;padding:14px;border-radius:8px;background:#f2f4f6;white-space:pre-wrap}
+small{color:#555} 
+</style></head>
+<body>
+<h1>Prueba de ubicación: La Popular</h1>
+<p>Vamos a comprobar si ArcGIS encuentra la dirección antes de modificar el mapa general.</p>
+<label for="key">Pegá aquí tu clave de ArcGIS</label>
+<input id="key" type="password" autocomplete="off" placeholder="Clave API">
+<small>La clave se usa solamente en esta prueba: no se guarda en el navegador ni se envía a Suárez Ahorra ni al chat.</small>
+<button id="test">Probar dirección</button>
+<div id="result" role="status">Esperando la prueba…</div>
+<script>
+const btn=document.getElementById('test'), key=document.getElementById('key'), out=document.getElementById('result');
+btn.addEventListener('click',async()=>{
+ const token=key.value.trim();
+ if(!token){out.textContent='Pegá la clave para comenzar.';return;}
+ btn.disabled=true;out.textContent='Consultando ArcGIS…';
+ try{
+  const p=new URLSearchParams({SingleLine:'Av. Alemanes del Volga 2717, Santa Trinidad, Coronel Suárez, Buenos Aires, Argentina',f:'json',token, outFields:'Match_addr,Addr_type',maxLocations:'1',forStorage:'false'});
+  const r=await fetch('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+p.toString());
+  const data=await r.json();
+  if(data.error){out.textContent='ArcGIS respondió con un error: '+(data.error.message||'Error desconocido')+'\n'+(data.error.details||[]).join('\n');return;}
+  const c=(data.candidates||[])[0];
+  if(!c||c.score<70){out.textContent='ArcGIS respondió, pero no encontró una coincidencia suficientemente precisa. Revisemos la dirección.';return;}
+  out.textContent='¡Encontrada!\nDirección: '+c.address+'\nPuntuación: '+c.score+'\nLatitud: '+c.location.y+'\nLongitud: '+c.location.x+'\n\nLa prueba funcionó. No cierres ni compartas tu clave.';
+ }catch(e){out.textContent='No se pudo completar la consulta: '+e.message+'\nRevisaremos permisos o restricciones de dominio.';}
+ finally{key.value='';btn.disabled=false;}
+});
+</script>
+</body></html>
