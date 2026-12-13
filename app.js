@@ -16,7 +16,7 @@ async function geocodeBusiness(i,b){
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717')){
   return {lat:-37.488414343261,lon:-61.925782119008};
  }
- const cacheKey='sa-map-geocode-v9-'+i;
+ const cacheKey='sa-map-geocode-v10-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
  if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
  const address=String(b.address||'').trim()+', Coronel Suárez, Buenos Aires, Argentina';
@@ -26,7 +26,7 @@ async function geocodeBusiness(i,b){
  const c=(data.candidates||[])[0];
  if(!c||!c.location||c.score<90)throw Error('No hay una coincidencia suficientemente precisa');
  const type=String(c.attributes?.Addr_type||'');
- if(!['PointAddress','SubAddress','StreetInt'].includes(type))throw Error('ArcGIS encontró solamente una calle o una zona, no el punto exacto');
+ if(!['PointAddress','SubAddress','StreetAddress','StreetInt'].includes(type))throw Error('ArcGIS encontró solamente una calle o una zona, no una dirección suficientemente precisa');
  const coords={lat:Number(c.location.y),lon:Number(c.location.x)};
  if(!Number.isFinite(coords.lat)||!Number.isFinite(coords.lon)||coords.lat<-37.75||coords.lat>-37.15||coords.lon<-62.45||coords.lon>-61.35)throw Error('La ubicación encontrada está fuera de la zona de Coronel Suárez');
  localStorage.setItem(cacheKey,JSON.stringify(coords));
