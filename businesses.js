@@ -947,7 +947,7 @@ window.BUSINESSES = [
   {
     "name": "El Club de las Mascotas",
     "category": "Mascotas",
-    "address": "Av. Alemanes del Volga 2719, Santa Trinidad",
+    "address": "Av. Uriburu 719, Coronel Suárez",
     "phone": "2926-404666",
     "offers": [
       "Toda la línea NUTRES. Todo para tus mascotas: alimentos, accesorios, juguetes y camitas.",
