@@ -12,7 +12,11 @@ function initLeafletMap(){if(leafletMap||!window.L)return;leafletMap=L.map('inte
 async function fetchMapJson(url,timeoutMs=12000){const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeoutMs);try{const res=await fetch(url,{signal:controller.signal,headers:{'Accept':'application/json'}});if(!res.ok)throw Error('HTTP '+res.status);return await res.json()}finally{clearTimeout(timer)}}
 const ARCGIS_API_KEY = String(window.SA_ARCGIS_API_KEY || "");
 async function geocodeBusiness(i,b){
- const cacheKey='sa-map-geocode-v8-'+i;
+ // Coordenada verificada manualmente en la prueba de ArcGIS y confirmada por el usuario.
+ if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717')){
+  return {lat:-37.488414343261,lon:-61.925782119008};
+ }
+ const cacheKey='sa-map-geocode-v9-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
  if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
  const address=String(b.address||'').trim()+', Coronel Suárez, Buenos Aires, Argentina';
