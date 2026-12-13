@@ -30,7 +30,7 @@ async function geocodeBusiness(i,b){
  let coords=null,lastError='No hay una coincidencia suficientemente precisa';
  for(const q of variants){
   const address=q+', Coronel Suárez, Buenos Aires, Argentina';
-  const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'10',forStorage:'false',countryCode:'ARG',interpolateLocation:'true',locationType:'street'});
+  const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'10',forStorage:'false',countryCode:'ARG',interpolatePointAddress:'true'});
   const data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),15000);
   if(data.error){lastError=data.error.message||'ArcGIS no autorizó la consulta';continue;}
   const candidates=(data.candidates||[]).filter(x=>x.location&&Number.isFinite(Number(x.location.y))&&Number.isFinite(Number(x.location.x)));
