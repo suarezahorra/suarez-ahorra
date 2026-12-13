@@ -12,30 +12,29 @@ function initLeafletMap(){if(leafletMap||!window.L)return;leafletMap=L.map('inte
 async function fetchMapJson(url,timeoutMs=12000){const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeoutMs);try{const res=await fetch(url,{signal:controller.signal,headers:{'Accept':'application/json'}});if(!res.ok)throw Error('HTTP '+res.status);return await res.json()}finally{clearTimeout(timer)}}
 const ARCGIS_API_KEY = String(window.SA_ARCGIS_API_KEY || "");
 async function geocodeBusiness(i,b){
- // Coordenada verificada manualmente en la prueba de ArcGIS y confirmada por el usuario.
+ // Coordenada verificada manualmente y confirmada por el usuario.
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717')){
   return {lat:-37.488414343261,lon:-61.925782119008};
  }
- const cacheKey='sa-map-geocode-v12-'+i;
+ const cacheKey='sa-map-geocode-v13-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
  if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
- // Si el comercio tiene varias sucursales, ubicar al menos la primera dirección.
  const rawAddress=String(b.address||'').split(';')[0].trim();
- // ArcGIS reconoce mejor las intersecciones con el separador "&" que con "esquina" o "y".
- const normalizedAddress=rawAddress
-  .replace(/\\s+esquina\\s+/ig,' & ')
-  .replace(/\\s+y\\s+/ig,' & ')
-  .replace(/\\s*&\\s*/g,' & ')
-  .trim();
- const queries=[normalizedAddress,rawAddress,rawAddress.replace(/\\s+esquina\\s+/ig,' y ')].filter((q,n,a)=>q&&a.indexOf(q)===n);
+ // Las intersecciones se prueban en formatos alternativos; no se alteran los nombres de calles en direcciones comunes.
+ const variants=[
+  rawAddress.replace(/\s+esquina\s+/ig,' & '),
+  rawAddress.replace(/\s+esquina\s+/ig,' y '),
+  rawAddress.replace(/\s+y\s+/ig,' & '),
+  rawAddress
+ ].map(x=>x.trim()).filter((x,n,a)=>x&&a.indexOf(x)===n);
  let coords=null,lastError='No hay una coincidencia suficientemente precisa';
- for(const q of queries){
+ for(const q of variants){
   const address=q+', Coronel Suárez, Buenos Aires, Argentina';
-  const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'5',forStorage:'false',countryCode:'ARG'});
+  const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'10',forStorage:'false',countryCode:'ARG',interpolateLocation:'true',locationType:'street'});
   const data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),15000);
   if(data.error){lastError=data.error.message||'ArcGIS no autorizó la consulta';continue;}
   const candidates=(data.candidates||[]).filter(x=>x.location&&Number.isFinite(Number(x.location.y))&&Number.isFinite(Number(x.location.x)));
-  const c=candidates.find(x=>x.score>=75&&['PointAddress','SubAddress','StreetAddress','StreetInt','StreetName'].includes(String(x.attributes?.Addr_type||'')));
+  const c=candidates.find(x=>Number(x.score)>=70&&['PointAddress','SubAddress','StreetAddress','StreetInt','StreetName','StreetMidBlock','StreetBetween','PointAddressInt'].includes(String(x.attributes?.Addr_type||'')));
   if(!c){lastError='No se encontró una dirección o intersección suficientemente precisa';continue;}
   const found={lat:Number(c.location.y),lon:Number(c.location.x)};
   if(found.lat<-37.75||found.lat>-37.15||found.lon<-62.45||found.lon>-61.35){lastError='La ubicación encontrada está fuera de la zona de Coronel Suárez';continue;}
