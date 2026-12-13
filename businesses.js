@@ -1441,6 +1441,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Artesanías Velvet",
+    "logo": "assets/logo_artesanias_velvet.jpg",
     "category": "Regalerías y Decoración",
     "address": "Sixto Rodríguez 834",
     "phone": "2926-407949",
@@ -1450,6 +1451,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Salve Regina",
+    "logo": "assets/logo_salve_regina.jpg",
     "category": "Regalerías y Decoración",
     "address": "República del Perú 1999",
     "phone": "2926-403325",
@@ -1460,6 +1462,7 @@ window.BUSINESSES = [
   },
   {
     "name": "Chapas Bravas",
+    "logo": "assets/logo_chapas_bravas.jpg",
     "category": "Regalerías y Decoración",
     "address": "Isla Soledad 650",
     "phone": "2926-409282",
