@@ -12,15 +12,17 @@ function initLeafletMap(){if(leafletMap||!window.L)return;leafletMap=L.map('inte
 async function fetchMapJson(url,timeoutMs=12000){const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeoutMs);try{const res=await fetch(url,{signal:controller.signal,headers:{'Accept':'application/json'}});if(!res.ok)throw Error('HTTP '+res.status);return await res.json()}finally{clearTimeout(timer)}}
 const ARCGIS_API_KEY = String(window.SA_ARCGIS_API_KEY || "");
 async function geocodeBusiness(i,b){
- const cacheKey='sa-map-geocode-v7-'+i;
+ const cacheKey='sa-map-geocode-v8-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
- if(!ARCGIS_API_KEY||ARCGIS_API_KEY.includes('PEGAR_AQUI'))throw Error('Falta configurar la clave de ArcGIS.');
+ if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
  const address=String(b.address||'').trim()+', Coronel Suárez, Buenos Aires, Argentina';
  const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'1',forStorage:'false'});
  const data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),12000);
  if(data.error)throw Error(data.error.message||'ArcGIS no autorizó la consulta');
  const c=(data.candidates||[])[0];
- if(!c||c.score<70||!c.location)throw Error('ArcGIS no encontró una coincidencia precisa');
+ if(!c||!c.location||c.score<90)throw Error('No hay una coincidencia suficientemente precisa');
+ const type=String(c.attributes?.Addr_type||'');
+ if(!['PointAddress','SubAddress','StreetInt'].includes(type))throw Error('ArcGIS encontró solamente una calle o una zona, no el punto exacto');
  const coords={lat:Number(c.location.y),lon:Number(c.location.x)};
  if(!Number.isFinite(coords.lat)||!Number.isFinite(coords.lon)||coords.lat<-37.75||coords.lat>-37.15||coords.lon<-62.45||coords.lon>-61.35)throw Error('La ubicación encontrada está fuera de la zona de Coronel Suárez');
  localStorage.setItem(cacheKey,JSON.stringify(coords));
