@@ -913,7 +913,7 @@ window.BUSINESSES = [
   {
     "name": "Magic Diseño & Papelería",
     "category": "Librerías, Jugueterías y Cotillón",
-    "address": "Dora B. de Barrera 1775, Santa Trinidad",
+    "address": "Dora Biurrarena de Arroquy 1775, Coronel Suárez",
     "phone": "2926-518819",
     "offers": [
       "Candy bar, souvenirs, invitaciones, fotoimanes y golosinas personalizadas."
