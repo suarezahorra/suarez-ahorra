@@ -1092,8 +1092,8 @@ window.BUSINESSES = [
     "phone": "2926456599",
     "offers": [
       "Tu próximo viaje es con FF Aventura y Circuitos Viajes y Turismo.",
-      "Viajes en diciembre: Mar del Plata 04/12 desde $279.000; Montevideo 04/12 desde $499.000; Jamaica 05/12 desde US$ 2.599.",
-      "Termas de Federación 28/12 desde $489.000; Villa de Merlo 29/12 desde $389.000. Comunicate y te asesoramos."
+      "Viajes en diciembre: Termas de Federación 28/12 desde $489.000; Villa de Merlo 29/12 desde $389.000.",
+      "Comunicate con nosotros y te asesoramos."
     ]
   },
   {
@@ -1196,18 +1196,6 @@ window.BUSINESSES = [
       "Bombas centrífugas y sumergibles. Armado de aguadas solares."
     ],
     "logo": "assets/logo_perfosuar.jpg"
-  },
-  {
-    "name": "Buró Librería y Gráfica",
-    "category": "Librerías, Jugueterías y Cotillón",
-    "address": "Avenida Casey 852",
-    "phone": "2926-417831",
-    "offers": [
-      "Gráfica, cartelería, corpóreos, imprenta y librería; golosinas personalizadas.",
-      "De lunes a viernes de 07:00 a 13:00 y de 15:30 a 20:00.",
-      "De lunes a viernes: 20% de reintegro con Cuenta DNI."
-    ],
-    "logo": "assets/logo_buro.jpg"
   },
   {
     "name": "Rinconcito Feliz",
@@ -1427,11 +1415,13 @@ window.BUSINESSES = [
     "phone": "2922-433909",
     "offers": [
       "Un hogar con cariño y acompañamiento. Porque su bienestar es nuestra prioridad.",
-      "Pensión Transitoria.",
-      "Servicio de Enfermería.",
-      "Servicio de Médico Clínico.",
-      "Servicio Psicológico.",
-      "Atención las 24 hs."
+      "Pensión transitoria.",
+      "Servicio de enfermería.",
+      "Servicio de médico clínico.",
+      "Servicio psicológico.",
+      "Atención las 24 hs.",
+      "Hay lugares disponibles.",
+      "Descuentos especiales en el primer mes al ingresar."
     ]
   },
   {
