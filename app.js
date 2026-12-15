@@ -20,9 +20,10 @@ const ARCGIS_API_KEY = String(window.SA_ARCGIS_API_KEY || "");
 function mapAddressParts(raw){
  let q=String(raw||'').split(';')[0].trim().replace(/^.*?,\s*(?=(?:av\.?|avenida|calle|pasaje|pje\.?|san\s+jos[eé]|maip[uú]|mitre|alem|belgrano|sarmiento|lamadrid|brandsen|urquiza|rivadavia|villegas|las\s+heras|monse[nñ]or|fray|hip[oó]lito|25\s+de\s+febrero|sixto|mateo|fundadores|coliqueo|garibaldi|baigorria|granaderos|euzkadi|salta|jun[ií]n|los\s+patos|congreso|catriel|isla|dora|rep[uú]blica|pueyrred[oó]n|juana|guayaquil|sol[ií]s|vollmer|alem|avellaneda|alsina|ameghino|conturbi|ituzaing[oó]|franc[eé]s|fray\s+luis|san\s+mart[ií]n)\b)/i,'');
  q=q.replace(/^R\.\s*Argentina\b/i,'República Argentina').replace(/^Av\.\s*/i,'Avenida ').replace(/^Pje\.\s*/i,'Pasaje ');
- const num=(q.match(/\b\d{1,5}\b/)||[])[0]||'';
+ const intersection=/\b(esquina|y)\b/i.test(q);
+ const nums=[...q.matchAll(/\b\d{1,5}\b/g)];
+ const num=intersection?'':(nums.length?nums[nums.length-1][0]:'');
  const beforeNum=num?q.slice(0,q.lastIndexOf(num)).trim():q;
- const intersection=/\b(esquina|y)\b/i.test(beforeNum);
  const streets=beforeNum.split(/\s+(?:esquina|y)\s+/i).map(x=>norm(x).replace(/\b(av|avenida|calle|pasaje|pje)\b/g,' ').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(t=>t.length>2&&!['coronel','suarez','santa','trinidad','pueblo','san','jose','maria','buenos','aires'].includes(t)));
  return {num,intersection,streets:streets.filter(x=>x.length)};
 }
