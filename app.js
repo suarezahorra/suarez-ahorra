@@ -4,52 +4,64 @@ function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function catButton(c){return `<button class="cat" data-cat="${esc(c)}">${esc(c)}</button>`}function card(b){let i=businesses.indexOf(b);return `<article class="card" data-biz="${i}"><div class="bizhead">${b.logo?`<img class="bizlogo" src="${esc(b.logo)}" alt="Logo de ${esc(b.name)}" loading="lazy">`:``}<div><div class="tag">${esc(b.category)}</div><h3>${esc(b.name)}</h3>${b.subtitle?`<div class="subtitle">${esc(b.subtitle)}</div>`:``}</div></div>${b.address?`<p><strong>⌖ ${esc(b.address)}</strong></p>`:''}${b.phone?`<p><strong>☎ ${phoneLinks(b.phone)}</strong></p>`:''}${b.website?`<p><a class="maplink" href="${esc(b.website)}" target="_blank" rel="noreferrer" onclick="event.stopPropagation()">Sitio web oficial ↗</a></p>`:''}${b.address?`<p>${addressDirections(b.address, 'maplink', b.name)}</p>`:''}<p class="offer">${esc((b.offers||[])[0]||'Consultá la ficha')}</p><div class="actions"><span class="small">Ver ficha →</span><button class="fav ${favorites.has(i)?'saved':''}" data-fav="${i}" aria-label="Guardar favorito">${favorites.has(i)?'♥':'♡'}</button></div></article>`}
 function renderCats(){let html=CATEGORIES.map(catButton).join('');$('#homeCats').innerHTML=CATEGORIES.map(catButton).join('');$('#allCats').innerHTML=html;{const list=businesses.filter(b=>b.category===chosenCategory),pages=Math.max(1,Math.ceil(list.length/10));categoryPage=Math.min(categoryPage,pages-1);const shown=list.slice(categoryPage*10,categoryPage*10+10);$('#categoryList').innerHTML=chosenCategory?`<div class="heading"><h2>${esc(chosenCategory)}</h2><span class="muted">${list.length} comercios</span></div><div class="cards">${shown.map(card).join('')||'<p class="empty">Todavía no hay comercios en este rubro.</p>'}</div>${pages>1?`<div class="pager"><button class="btn secondary" data-page="prev" ${categoryPage===0?'disabled':''}>← Anterior</button><span class="muted">Página ${categoryPage+1} de ${pages}</span><button class="btn secondary" data-page="next" ${categoryPage>=pages-1?'disabled':''}>Siguiente →</button></div>`:''}`:'';}}
 function googleDirectionsUrl(name,address){return 'https://www.google.com/maps/dir/?api=1&'+(userCoords?'origin='+encodeURIComponent(userCoords.lat+','+userCoords.lon)+'&':'')+'destination='+encodeURIComponent((name?name+', ':'')+address+', Coronel Suárez, Buenos Aires, Argentina')}function addressDirections(address, cls='maplink', name=''){return String(address||'').split(';').map((a,i)=>a.trim()?`<a class="${cls}" href="${googleDirectionsUrl(name,a.trim())}" target="_blank" rel="noreferrer">Cómo llegar${String(address).split(';').filter(x=>x.trim()).length>1?' ('+(i+1)+')':''} ↗</a>`:'').filter(Boolean).join(' ')}let leafletMap=null,activeMarker=null,selectedMapBusiness=null;
-function hasMapAddress(address){const a=norm(address);return !!a&& !a.includes('y zona')&&!a.includes('zona')&&!a.includes('a domicilio');}
+function hasMapAddress(address){
+ const raw=String(address||'').split(';')[0].trim();
+ if(!raw||/^(coronel\s+su[aá]rez|santa\s+trinidad|san\s+jos[eé]|santa\s+mar[ií]a)$/i.test(raw))return false;
+ const a=norm(raw);
+ if(a.includes('y zona')||a.includes('zona')||a.includes('a domicilio'))return false;
+ return /\d/.test(raw)||/\b(esquina|y)\b/i.test(raw);
+}
 function mapBusinessOptions(category=''){return businesses.map((b,i)=>({b,i})).filter(x=>hasMapAddress(x.b.address)&&(!category||x.b.category===category));}
 let mapMarkerLayer=null,mapMarkers=new Map(),mapLoading=false,mapLoaded=false;
-function renderMap(){const cats=[...new Set(businesses.map(b=>b.category))].sort((a,b)=>a.localeCompare(b,'es'));const cat=$('#mapCategory'),biz=$('#mapBusiness');if(!cat||!biz)return;const prevCat=cat.value;cat.innerHTML='<option value="">Todos los rubros</option>'+cats.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join('');if(cats.includes(prevCat))cat.value=prevCat;const prevBiz=biz.value;const list=mapBusinessOptions(cat.value);biz.innerHTML='<option value="">Elegí un comercio con dirección…</option>'+list.map(({b,i})=>'<option value="'+i+'">'+esc(b.name)+' · '+esc(b.category)+'</option>').join('');if(list.some(x=>String(x.i)===prevBiz))biz.value=prevBiz;$('#mapCount').textContent=list.length+' comercios con dirección precisa';const root=$('#mapBusinesses');if(root)root.innerHTML=list.map(({b,i})=>'<article class="card"><div class="bizhead">'+(b.logo?'<img class="bizlogo" src="'+esc(b.logo)+'" alt="Logo de '+esc(b.name)+'" loading="lazy">':'')+'<div><div class="tag">'+esc(b.category)+'</div><h3>'+esc(b.name)+'</h3></div></div><p><strong>⌖ '+esc(b.address)+'</strong></p><button class="btn secondary" data-map-biz="'+i+'">Ver en el mapa</button></article>').join('');if(mapMarkerLayer){const selected=cat.value;mapMarkers.forEach(item=>{if(!selected||item.category===selected)item.marker.addTo(mapMarkerLayer);else mapMarkerLayer.removeLayer(item.marker);});}}
+function renderMap(){const cats=[...new Set(businesses.map(b=>b.category))].sort((a,b)=>a.localeCompare(b,'es'));const cat=$('#mapCategory'),biz=$('#mapBusiness');if(!cat||!biz)return;const prevCat=cat.value;cat.innerHTML='<option value="">Todos los rubros</option>'+cats.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join('');if(cats.includes(prevCat))cat.value=prevCat;const prevBiz=biz.value;const list=mapBusinessOptions(cat.value);biz.innerHTML='<option value="">Elegí un comercio con dirección…</option>'+list.map(({b,i})=>'<option value="'+i+'">'+esc(b.name)+' · '+esc(b.category)+'</option>').join('');if(list.some(x=>String(x.i)===prevBiz))biz.value=prevBiz;$('#mapCount').textContent=list.length+' comercios con dirección cargada';const root=$('#mapBusinesses');if(root)root.innerHTML=list.map(({b,i})=>'<article class="card"><div class="bizhead">'+(b.logo?'<img class="bizlogo" src="'+esc(b.logo)+'" alt="Logo de '+esc(b.name)+'" loading="lazy">':'')+'<div><div class="tag">'+esc(b.category)+'</div><h3>'+esc(b.name)+'</h3></div></div><p><strong>⌖ '+esc(b.address)+'</strong></p><button class="btn secondary" data-map-biz="'+i+'">Ver en el mapa</button></article>').join('');if(mapMarkerLayer){const selected=cat.value;mapMarkers.forEach(item=>{if(!selected||item.category===selected)item.marker.addTo(mapMarkerLayer);else mapMarkerLayer.removeLayer(item.marker);});}}
 function initLeafletMap(){if(leafletMap||!window.L)return;leafletMap=L.map('interactiveMap').setView([-37.4547,-61.9334],13);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> contributors'}).addTo(leafletMap);mapMarkerLayer=L.layerGroup().addTo(leafletMap);}
 async function fetchMapJson(url,timeoutMs=12000){const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeoutMs);try{const res=await fetch(url,{signal:controller.signal,headers:{'Accept':'application/json'}});if(!res.ok)throw Error('HTTP '+res.status);return await res.json()}finally{clearTimeout(timer)}}
 const ARCGIS_API_KEY = String(window.SA_ARCGIS_API_KEY || "");
+function mapAddressParts(raw){
+ let q=String(raw||'').split(';')[0].trim().replace(/^.*?,\s*(?=(?:av\.?|avenida|calle|pasaje|pje\.?|san\s+jos[eé]|maip[uú]|mitre|alem|belgrano|sarmiento|lamadrid|brandsen|urquiza|rivadavia|villegas|las\s+heras|monse[nñ]or|fray|hip[oó]lito|25\s+de\s+febrero|sixto|mateo|fundadores|coliqueo|garibaldi|baigorria|granaderos|euzkadi|salta|jun[ií]n|los\s+patos|congreso|catriel|isla|dora|rep[uú]blica|pueyrred[oó]n|juana|guayaquil|sol[ií]s|vollmer|alem|avellaneda|alsina|ameghino|conturbi|ituzaing[oó]|franc[eé]s|fray\s+luis|san\s+mart[ií]n)\b)/i,'');
+ q=q.replace(/^R\.\s*Argentina\b/i,'República Argentina').replace(/^Av\.\s*/i,'Avenida ').replace(/^Pje\.\s*/i,'Pasaje ');
+ const num=(q.match(/\b\d{1,5}\b/)||[])[0]||'';
+ const beforeNum=num?q.slice(0,q.lastIndexOf(num)).trim():q;
+ const intersection=/\b(esquina|y)\b/i.test(beforeNum);
+ const streets=beforeNum.split(/\s+(?:esquina|y)\s+/i).map(x=>norm(x).replace(/\b(av|avenida|calle|pasaje|pje)\b/g,' ').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(t=>t.length>2&&!['coronel','suarez','santa','trinidad','pueblo','san','jose','maria','buenos','aires'].includes(t)));
+ return {num,intersection,streets:streets.filter(x=>x.length)};
+}
+function mapCandidateMatches(raw,matchAddr,addrType,score){
+ const p=mapAddressParts(raw), m=norm(matchAddr||'');
+ if(!m||score<85)return false;
+ if(p.num){
+  if(!m.split(/\s+/).includes(p.num))return false;
+  const core=p.streets[0]||[];
+  return core.length>0&&core.some(t=>m.includes(t));
+ }
+ if(p.intersection){
+  if(addrType!=='StreetInt')return false;
+  return p.streets.length>=2&&p.streets[0].some(a=>m.includes(a))&&p.streets[1].some(b=>m.includes(b));
+ }
+ return false;
+}
 async function geocodeBusiness(i,b){
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717'))return {lat:-37.488414343261,lon:-61.925782119008};
- const cacheKey='sa-map-geocode-v18-'+i;
- try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
+ const cacheKey='sa-map-geocode-v19-'+i;
+ try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon)&&c.lat>=-37.75&&c.lat<=-37.15&&c.lon>=-62.45&&c.lon<=-61.35)return c;}}catch(e){}
  const rawAddress=String(b.address||'').split(';')[0].trim();
- if(!rawAddress||/^coronel su[aá]rez$/i.test(rawAddress))throw Error('La dirección no indica una calle y altura.');
+ if(!hasMapAddress(rawAddress))throw Error('No tiene una dirección de calle y altura o esquina verificable.');
  if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
- const locality=/santa trinidad/i.test(rawAddress)?'Santa Trinidad, Coronel Suárez':'Coronel Suárez';
+ const locality=/santa trinidad/i.test(rawAddress)?'Santa Trinidad, Coronel Suárez':/san jos[eé]/i.test(rawAddress)?'Pueblo San José, Coronel Suárez':/santa mar[ií]a/i.test(rawAddress)?'Pueblo Santa María, Coronel Suárez':'Coronel Suárez';
  const expandedAddress=rawAddress.replace(/^R\.\s*Argentina\b/i,'República Argentina');
- const variants=[
-  expandedAddress.replace(/\s+esquina\s+/ig,' & '),
-  expandedAddress.replace(/\s+esquina\s+/ig,' y '),
-  expandedAddress.replace(/\s+y\s+/ig,' & '),
-  expandedAddress
- ].map(x=>x.trim()).filter((x,n,a)=>x&&a.indexOf(x)===n);
- let coords=null,lastError='No se encontró una dirección suficientemente precisa';
- // ArcGIS: probar primero la dirección original y sus variantes con localidad explícita.
+ const variants=[expandedAddress.replace(/\s+esquina\s+/ig,' & '),expandedAddress.replace(/\s+esquina\s+/ig,' y '),expandedAddress.replace(/\s+y\s+/ig,' & '),expandedAddress].map(x=>x.trim()).filter((x,n,a)=>x&&a.indexOf(x)===n);
+ let coords=null,lastError='No se encontró una coincidencia exacta para la dirección';
  for(const q of variants){
   const address=q+', '+locality+', Partido de Coronel Suárez, Buenos Aires, Argentina';
   const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'10',forStorage:'false',countryCode:'ARG'});
   const data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),15000);
   if(data.error){lastError=data.error.message||lastError;continue;}
   const candidates=(data.candidates||[]).filter(x=>x.location&&Number.isFinite(Number(x.location.y))&&Number.isFinite(Number(x.location.x)));
-  const c=candidates.find(x=>Number(x.score)>=70&&['PointAddress','SubAddress','StreetAddress','StreetInt','StreetName','StreetMidBlock','StreetBetween','PointAddressInt'].includes(String(x.attributes?.Addr_type||'')));
-  if(!c){lastError='ArcGIS no encontró una coincidencia precisa';continue;}
+  const c=candidates.find(x=>mapCandidateMatches(rawAddress,x.address||x.attributes?.Match_addr,x.attributes?.Addr_type,Number(x.score)||0));
+  if(!c){lastError='El resultado no coincide con la calle y altura indicadas';continue;}
   const found={lat:Number(c.location.y),lon:Number(c.location.x)};
   if(found.lat>=-37.75&&found.lat<=-37.15&&found.lon>=-62.45&&found.lon<=-61.35){coords=found;break;}
-  lastError='ArcGIS devolvió una ubicación fuera del área local';
- }
- // Respaldo con OpenStreetMap/Nominatim, acotado geográficamente para evitar falsos positivos.
- if(!coords){
-  for(const q of variants){
-   const params=new URLSearchParams({format:'jsonv2',q:q+', '+locality+', Buenos Aires, Argentina',countrycodes:'ar',limit:'3',addressdetails:'1',viewbox:'-62.45,-37.15,-61.35,-37.75',bounded:'1'});
-   try{
-    const res=await fetchMapJson('https://nominatim.openstreetmap.org/search?'+params.toString(),12000);
-    const match=(Array.isArray(res)?res:[]).find(x=>x.lat&&x.lon&&Number(x.lat)>=-37.75&&Number(x.lat)<=-37.15&&Number(x.lon)>=-62.45&&Number(x.lon)<=-61.35);
-    if(match){coords={lat:Number(match.lat),lon:Number(match.lon)};break;}
-   }catch(e){lastError='No respondió el servicio alternativo de mapas';}
-  }
+  lastError='La ubicación encontrada está fuera del área de Coronel Suárez';
  }
  if(!coords)throw Error(lastError);
  localStorage.setItem(cacheKey,JSON.stringify(coords));
