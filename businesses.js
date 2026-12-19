@@ -604,8 +604,8 @@ window.BUSINESSES = [
     "address": "17 de Agosto 223",
     "phone": "2926-516510",
     "offers": [
-      "Se pueden encargar arrollados de 1 o 2 kg para las fiestas.",
-      "2 kg de pata muslo $11.000; 3 kg de pata muslo $15.000; 1 kg de milanesas de pechuga $11.000; 3 kg de alitas $9.000.",
+      "Ya podés encargar arrollados de 1 o 2 kg para las fiestas: $15.900 el kg.",
+      "2 kg de pata muslo $11.000; 3 kg de pata muslo $15.000; 1 kg de milanesas de pechuga $11.000; 3 kg de alitas $9.000. ¡Y muchas ofertas más!",
       "20% de reintegro con Cuenta DNI de lunes a viernes. Aceptamos todos los medios de pago."
     ],
     "logo": "assets/logo_original_pehuenia_poller_a.jpeg"
