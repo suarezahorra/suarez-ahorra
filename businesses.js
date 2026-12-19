@@ -592,7 +592,7 @@ window.BUSINESSES = [
     "address": "Ituzaingó 2218, Santa Trinidad",
     "phone": "2926-455249",
     "offers": [
-      "3 kg de pata muslo $15.000; 2 kg de picada de pollo $13.000; 1 pollo $12.500.",
+      "2 pollos por $21.000; 3 kg de pata muslo $15.000; 2 kg de picada de pollo $13.000; 1 pollo $12.500.",
       "1 pollo + 3 kg de pata muslo $25.000; 20 hamburguesas $12.000 y muchas ofertas más.",
       "Abierto los domingos por la tarde. Para las fiestas: arrollados, fiambres primavera y ensalada de frutas."
     ],
