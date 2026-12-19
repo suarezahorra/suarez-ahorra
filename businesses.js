@@ -128,10 +128,10 @@ window.BUSINESSES = [
     "address": "Brandsen 145",
     "phone": "2926473083",
     "offers": [
-      "15% de descuento llevando 1 prenda; 20% llevando 2; 25% llevando 3 y 30% llevando 4 prendas o más. Solo en efectivo.",
-      "Visa y Mastercard: 3 o 6 cuotas sin interés.",
-      "35% de reintegro + 6 cuotas sin interés con Banco Provincia. Con BNA+: 30% de ahorro y 12 cuotas."
-    ]
+        "15% de descuento llevando 1 prenda; 20% llevando 2; 25% llevando 3 y 30% llevando 4 prendas o más. Solo en efectivo.",
+        "Visa y Mastercard: 3 o 6 cuotas sin interés.",
+        "35% de reintegro + 6 cuotas sin interés con Banco Provincia. Con BNA+: 30% de ahorro y 12 cuotas."
+      ],
   },
   {
     "logo": "assets/logo_original_complejo_el_triunfo_padel.png",
@@ -225,10 +225,10 @@ window.BUSINESSES = [
     "address": "Mitre 1615; Av. Alemanes del Volga 1009, Santa María",
     "phone": "2926454362",
     "offers": [
-      "Indumentaria para ambos sexos; prendas importadas de Italia.",
-      "Shorts $25.000; remeras $10.000; vestidos $20.000; jeans $35.000; camisas $15.000.",
-      "30% de descuento abonando en efectivo."
-    ,
+        "Indumentaria para ambos sexos. Prendas importadas de Italia.",
+        "Shorts $25.000; remeras $10.000; vestidos $20.000; jeans $35.000; camisas $15.000.",
+        "30% de descuento abonando en efectivo."
+      ],
     "logo": "assets/logo_original_bora_bora.jpeg"
   },
   {
@@ -237,12 +237,12 @@ window.BUSINESSES = [
     "address": "Junín 4050, Pueblo San José",
     "phone": "2926515115",
     "offers": [
-      "Miércoles y sábados: 3 cuotas sin interés con todas las tarjetas.",
-      "Vestidos y monitos desde $19.000.",
-      "Remeras desde $15.000; blusas y camisas desde $19.000.",
-      "Viernes y sábados: 4 o 6 cuotas sin interés y 10% de ahorro con tarjetas Banco Provincia.",
-      "Domingos: atención en horario a coordinar."
-    ,
+        "Miércoles y sábados: 3 cuotas sin interés con todas las tarjetas.",
+        "Vestidos y monitos desde $19.000.",
+        "Remeras desde $15.000; blusas y camisas desde $19.000 y muchas ofertas más.",
+        "Viernes y sábados: 4 o 6 cuotas sin interés y 10% de ahorro con tarjetas Banco Provincia.",
+        "Te atendemos los domingos en horario a coordinar."
+      ],
     "logo": "assets/logo_morada.jpg"
   },
   {
@@ -285,11 +285,11 @@ window.BUSINESSES = [
     "address": "Los Patos 961",
     "phone": "",
     "offers": [
-      "Zapatillas importadas.",
-      "De lunes a viernes: 20% de reintegro abonando con Cuenta DNI.",
-      "Viernes y sábados: 35% de ahorro y 6 cuotas sin interés con tarjetas Banco Provincia.",
-      "ELEBAR: 9 cuotas sin interés y 25% de reintegro."
-    ,
+        "Zapatillas importadas.",
+        "De lunes a viernes: 20% de reintegro abonando con Cuenta DNI.",
+        "Viernes y sábados: 35% de ahorro y 6 cuotas sin interés con tarjetas Banco Provincia.",
+        "ELEBAR: 9 cuotas sin interés y 25% de reintegro."
+      ],
     "logo": "assets/logo_moda_urbana_correcto.jpg"
   },
   {
@@ -311,12 +311,12 @@ window.BUSINESSES = [
     "address": "Las Heras 97",
     "phone": "2926-462313",
     "offers": [
-      "Nuevos ingresos: vestidos, monos, palazos, cintos, conjuntos sastreros y más.",
-      "Vestidos desde $12.000.",
-      "Polleras desde $10.000.",
-      "Miércoles, viernes y sábados: 3 cuotas sin interés a precio de efectivo.",
-      "Prendas desde $10.000."
-    ,
+        "Nuevos ingresos: vestidos, monos, palazos, cintos, conjuntos sastreros y más.",
+        "Vestidos desde $12.000.",
+        "Polleras desde $10.000.",
+        "Miércoles, viernes y sábados: 3 cuotas sin interés a precio de efectivo.",
+        "Prendas desde $10.000."
+      ],
     "logo": "assets/logo_lunea_correcto.jpg"
   },
   {
@@ -325,14 +325,14 @@ window.BUSINESSES = [
     "address": "Brandsen esquina Lamadrid",
     "phone": "11-5724-5561",
     "offers": [
-      "Prendas distintas siempre.",
-      "Marcas de diseño en Suárez: Levi's, LaMode, Pato Pampa, La Cofradía, Tucci y Doll Store.",
-      "Banco Provincia: 25% de descuento y 6 cuotas con Visa y Mastercard bancarias.",
-      "3 cuotas sin interés.",
-      "Banco Nación: 30% de descuento y hasta 12 cuotas.",
-      "ELEBAR: 25% de descuento.",
-      "COOPERPLUS: 15% de descuento."
-    ],
+        "Prendas distintas siempre.",
+        "Marcas de diseño en Suárez: Levi's, LaMode, Pato Pampa, La Cofradía, Tucci y Doll Store.",
+        "Banco Provincia: 25% de descuento y 6 cuotas con Visa y Mastercard bancarias.",
+        "3 cuotas sin interés.",
+        "Banco Nación: 30% de descuento y hasta 12 cuotas.",
+        "ELEBAR: 25% de descuento.",
+        "COOPERPLUS: 15% de descuento."
+      ],
     "logo": "assets/logo_original_lola_narsh.jpeg"
   },
   {
@@ -352,14 +352,14 @@ window.BUSINESSES = [
     "address": "Brandsen 283",
     "phone": "11-5724-5561",
     "offers": [
-      "El local de hombres más esperado en Suárez.",
-      "Nuestras marcas: Levi's, Pato Pampa y Elepants.",
-      "Banco Provincia: 25% de descuento y 6 cuotas con Visa y Mastercard bancarias.",
-      "3 cuotas sin interés.",
-      "Banco Nación: 30% de descuento y hasta 12 cuotas.",
-      "ELEBAR: 25% de descuento.",
-      "COOPERPLUS: 15% de descuento."
-    ],
+        "El local de hombres más esperado en Suárez.",
+        "Nuestras marcas: Levi's, Pato Pampa y Elepants.",
+        "Banco Provincia: 25% de descuento y 6 cuotas con Visa y Mastercard bancarias.",
+        "3 cuotas sin interés.",
+        "Banco Nación: 30% de descuento y hasta 12 cuotas.",
+        "ELEBAR: 25% de descuento.",
+        "COOPERPLUS: 15% de descuento."
+      ],
     "logo": "assets/logo_con_h_correcto.jpg"
   },
   {
@@ -397,11 +397,12 @@ window.BUSINESSES = [
     "address": "Av. Alemanes del Volga 2655, Santa Trinidad",
     "phone": "2926-404521",
     "offers": [
-      "Queso cremoso Dayegui $9.400/kg; pollo al asador $30.000.",
-      "Hamburguesa + cono de fritas $12.000; pizza muzzarella $15.000; 1/2 kg de fiambre surtido $7.200.",
-      "Además: tartas, pastas, pastel de papa, fiambre primavera, hamburguesas y muchas ofertas más.",
-      "20% de reintegro con Cuenta DNI de lunes a viernes."
-    ]
+        "Fiambrería y rotisería. Pollo al asador $30.000.",
+        "Ensalada rusa: 3/4 personas $9.500; 5/6 personas $16.000.",
+        "Huevos rellenos x 6 $6.500; fiambre primavera grande $32.000; pionono entero $25.000.",
+        "Picadas: 2/3 personas $25.000; 4/5 personas $32.000 y muchas ofertas más.",
+        "20% de reintegro con Cuenta DNI de lunes a viernes."
+      ],
   },
   {
     "name": "Punto Casero",
@@ -602,10 +603,10 @@ window.BUSINESSES = [
     "address": "Ituzaingó 2218, Santa Trinidad",
     "phone": "2926-455249",
     "offers": [
-      "2 pollos por $21.000; 3 kg de pata muslo $15.000; 2 kg de picada de pollo $13.000; 1 pollo $12.500.",
-      "1 pollo + 3 kg de pata muslo $25.000; 20 hamburguesas $12.000 y muchas ofertas más.",
-      "Abierto los domingos por la tarde. Para las fiestas: arrollados, fiambres primavera y ensalada de frutas."
-    ],
+        "2 pollos por $21.000; 3 kg de pata muslo $15.000; 2 kg de picada de pollo $13.000; 1 pollo $12.500.",
+        "1 pollo + 3 kg de pata muslo $25.000; 20 hamburguesas $12.000 y muchas ofertas más.",
+        "Abierto los domingos a la tarde. Para las fiestas: arrollados, fiambres primavera y ensalada de frutas."
+      ],
     "logo": "assets/logo_original_la_cresta_polleria.jpg"
   },
   {
@@ -614,10 +615,10 @@ window.BUSINESSES = [
     "address": "17 de Agosto 223",
     "phone": "2926-516510",
     "offers": [
-      "Ya podés encargar arrollados de 1 o 2 kg para las fiestas: $15.900 el kg.",
-      "2 kg de pata muslo $11.000; 3 kg de pata muslo $15.000; 1 kg de milanesas de pechuga $11.000; 3 kg de alitas $9.000. ¡Y muchas ofertas más!",
-      "20% de reintegro con Cuenta DNI de lunes a viernes. Aceptamos todos los medios de pago."
-    ],
+        "Ya podés encargar arrollados de 1 o 2 kg para las fiestas: $15.900 el kg.",
+        "2 kg de pata muslo $11.000; 3 kg de pata muslo $15.000; 1 kg de milanesas de pechuga $11.000; 3 kg de alitas $9.000 y muchas ofertas más.",
+        "20% de reintegro con Cuenta DNI de lunes a viernes. Aceptamos todos los medios de pago."
+      ],
     "logo": "assets/logo_original_pehuenia_poller_a.jpeg"
   },
   {
@@ -637,13 +638,13 @@ window.BUSINESSES = [
     "address": "Belgrano esquina Sarmiento",
     "phone": "2926-500643",
     "offers": [
-      "Hasta 50% de descuento en productos seleccionados de perfumería.",
-      "4 cuotas sin interés en productos Lidherma y 25% de descuento en efectivo.",
-      "Martes, jueves y sábados: 10% de descuento en perfumes.",
-      "30% de descuento en lentes para leer.",
-      "Descuentos especiales en balanzas, tensiómetros y oxímetros.",
-      "Todos los días 15 de cada mes: 15% de descuento."
-    ,
+        "Hasta 50% de descuento en productos seleccionados de perfumería.",
+        "4 cuotas sin interés en productos Lidherma y 25% de descuento en efectivo.",
+        "Martes, jueves y sábados: 10% de descuento en perfumes.",
+        "30% de descuento en lentes para leer.",
+        "Descuentos especiales en balanzas, tensiómetros y oxímetros.",
+        "Todos los días 15 de cada mes: 15% de descuento."
+      ],
     "logo": "assets/logo_original_farmacia_schuvab.jpeg"
   },
   {
@@ -664,11 +665,11 @@ window.BUSINESSES = [
     "address": "Av. San Martín 218",
     "phone": "2926-409706",
     "offers": [
-      "30% de descuento en productos Lidherma.",
-      "10% de descuento en perfumes.",
-      "Promociones de Más Farmacias con hasta 50% de descuento.",
-      "Marroquinería especial para regalar en estas fiestas."
-    ,
+        "En productos Lidherma: 30% de descuento.",
+        "Perfumes: 10% de descuento.",
+        "Promociones de Más Farmacias con hasta 50% de descuento.",
+        "Marroquinería especial para regalar en estas fiestas."
+      ],
     "logo": "assets/logo_original_farmacia_g_mez.jpeg"
   },
   {
@@ -677,13 +678,13 @@ window.BUSINESSES = [
     "address": "Belgrano 1269",
     "phone": "2926-500905",
     "offers": [
-      "Hasta 50% de descuento en Eucerin, ISDIN, Vichy y La Roche-Posay.",
-      "Hasta 40% de descuento en Dermaglós y Caviahue.",
-      "Preparados especiales.",
-      "Envíos sin cargo.",
-      "6 cuotas sin interés con Banco Provincia y 35% de ahorro.",
-      "Aceptamos todos los bonos de descuento."
-    ,
+        "Hasta 50% de descuento en Eucerin, ISDIN, Vichy y La Roche-Posay.",
+        "Hasta 40% de descuento en Dermaglós y Caviahue.",
+        "Preparados especiales.",
+        "Envíos sin cargo.",
+        "6 cuotas sin interés con Banco Provincia y 35% de ahorro.",
+        "Aceptamos todos los bonos de descuento."
+      ],
     "logo": "assets/logo_original_farmacia_fonzo.jpeg"
   },
   {
@@ -883,10 +884,11 @@ window.BUSINESSES = [
     "address": "Av. Conturbi esquina Belgrano",
     "phone": "2926-417627",
     "offers": [
-      "Agendas, planificadores y almanaques 2027.",
-      "Todo el cotillón para decorar la Navidad y variedad de juguetes para Papá Noel.",
-      "20% de reintegro con Cuenta DNI de lunes a viernes; 10% de reintegro en 4 o 6 cuotas sin interés con tarjetas de crédito Banco Provincia, todos los días."
-    ],
+        "Recibimos gran variedad de juguetes para Papá Noel.",
+        "Todo el cotillón para decorar en estas fiestas.",
+        "Del 19 al 23: promoción Banco Provincia, 25% de descuento hasta en 6 cuotas.",
+        "De lunes a viernes: 20% de reintegro con Cuenta DNI."
+      ],
     "logo": "assets/logo_la_esquina.png"
   },
   {
@@ -907,10 +909,11 @@ window.BUSINESSES = [
     "address": "Catriel 7 esquina Logia Lautaro",
     "phone": "2926-464137",
     "offers": [
-      "Artículos de librería y juguetería; personalizamos tazas, remeras y lo que quieras.",
-      "Cuadros montados en madera, tazas personalizadas y agendas 2027.",
-      "15% de descuento en efectivo; 3 cuotas sin interés con tarjetas bancarias Banco Provincia; 4 cuotas sin interés y 10% de reintegro."
-    ],
+        "Artículos de librería y juguetería. Personalizamos tazas, remeras y lo que quieras.",
+        "Cuadros montados en madera, tazas personalizadas y agendas 2027 con 25% de descuento en efectivo o transferencia.",
+        "Superando los $40.000, en efectivo o transferencia, descuentos del 15%.",
+        "Promoción con tarjeta bancaria: 3 cuotas sin interés."
+      ],
     "logo": "assets/logo_matices.png"
   },
   {
@@ -1108,10 +1111,11 @@ window.BUSINESSES = [
     "address": "Lamadrid 891",
     "phone": "2926456599",
     "offers": [
-      "Tu próximo viaje es con FF Aventura y Circuitos Viajes y Turismo.",
-      "Viajes en diciembre: Termas de Federación 28/12 desde $489.000; Villa de Merlo 29/12 desde $389.000.",
-      "Comunicate con nosotros y te asesoramos."
-    ]
+        "Tu próximo viaje es con FF Aventura y Circuitos Viajes y Turismo.",
+        "Viajes en enero: 05 - Crucero Costa Diadema desde US$1.600; 07 - Los Antiguos desde $690.000; 10 - Camboriú desde US$890.",
+        "13 - Mar del Plata desde $349.000; 13 - Crucero Costa Serena desde US$1.700; 24 - Camboriú desde US$890.",
+        "Comunicate con nosotros y te asesoramos."
+      ],
   },
   {
     "name": "Farmacia Coronel Suárez",
@@ -1404,9 +1408,10 @@ window.BUSINESSES = [
     "address": "Salta y Juramento",
     "phone": "2926-497364",
     "offers": [
-      "En Mundo Creativo encontrarás una gran variedad de juguetes didácticos de madera y de tela, títeres, disfraces, juegos de mesa y muchísimas propuestas para estimular la imaginación, la creatividad y el aprendizaje a través del juego.",
-      "Instagram: @csmundocreativo."
-    ],
+        "20% de descuento en efectivo o transferencia.",
+        "De lunes a viernes: promoción con Cuenta DNI, 20% de reintegro.",
+        "Todos los días: hasta 5 cuotas sin interés con Visa y Mastercard."
+      ],
     "logo": "assets/logo_mundo_creativo.jpg"
   },
   {
