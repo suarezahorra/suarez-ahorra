@@ -128,9 +128,9 @@ window.BUSINESSES = [
     "address": "Brandsen 145",
     "phone": "2926473083",
     "offers": [
-      "15% de descuento llevando una prenda; 20% llevando 2; 25% llevando 3; 30% llevando 4 prendas o más. Solo en efectivo.",
+      "15% de descuento llevando 1 prenda; 20% llevando 2; 25% llevando 3 y 30% llevando 4 prendas o más. Solo en efectivo.",
       "Visa y Mastercard: 3 o 6 cuotas sin interés.",
-      "30% de reintegro + 6 cuotas sin interés Banco Provincia viernes y sábados."
+      "35% de reintegro + 6 cuotas sin interés con Banco Provincia. Con BNA+: 30% de ahorro y 12 cuotas."
     ]
   },
   {
