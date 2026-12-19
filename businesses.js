@@ -226,9 +226,9 @@ window.BUSINESSES = [
     "phone": "2926454362",
     "offers": [
       "Indumentaria para ambos sexos; prendas importadas de Italia.",
-      "Short $25.000; remeras $10.000; vestidos $20.000; jeans $35.000.",
-      "30% OFF abonando en efectivo."
-    ],
+      "Shorts $25.000; remeras $10.000; vestidos $20.000; jeans $35.000; camisas $15.000.",
+      "30% de descuento abonando en efectivo."
+    ,
     "logo": "assets/logo_original_bora_bora.jpeg"
   },
   {
@@ -237,10 +237,12 @@ window.BUSINESSES = [
     "address": "Junín 4050, Pueblo San José",
     "phone": "2926515115",
     "offers": [
-      "Miércoles y sábados 3 cuotas sin interés con todas las tarjetas.",
-      "Jeans $29.000–$39.000; remeras desde $13.000; blusas y camisas desde $19.000.",
-      "Viernes y sábados 6 cuotas sin interés y 30% ahorro Banco Provincia; domingos con horario a coordinar."
-    ],
+      "Miércoles y sábados: 3 cuotas sin interés con todas las tarjetas.",
+      "Vestidos y monitos desde $19.000.",
+      "Remeras desde $15.000; blusas y camisas desde $19.000.",
+      "Viernes y sábados: 4 o 6 cuotas sin interés y 10% de ahorro con tarjetas Banco Provincia.",
+      "Domingos: atención en horario a coordinar."
+    ,
     "logo": "assets/logo_morada.jpg"
   },
   {
@@ -284,10 +286,10 @@ window.BUSINESSES = [
     "phone": "",
     "offers": [
       "Zapatillas importadas.",
-      "Lunes a viernes: 20% de reintegro abonando con Cuenta DNI.",
-      "Viernes y sábados: 10% de ahorro y 4 o 6 cuotas sin interés con tarjetas Banco Provincia.",
-      "ELEBAR: 3 o 5 cuotas sin interés."
-    ],
+      "De lunes a viernes: 20% de reintegro abonando con Cuenta DNI.",
+      "Viernes y sábados: 35% de ahorro y 6 cuotas sin interés con tarjetas Banco Provincia.",
+      "ELEBAR: 9 cuotas sin interés y 25% de reintegro."
+    ,
     "logo": "assets/logo_moda_urbana_correcto.jpg"
   },
   {
@@ -309,10 +311,12 @@ window.BUSINESSES = [
     "address": "Las Heras 97",
     "phone": "2926-462313",
     "offers": [
-      "¡Nuevos ingresos! Vestidos, monos, palazos, cintos, conjuntos sastreros y más.",
+      "Nuevos ingresos: vestidos, monos, palazos, cintos, conjuntos sastreros y más.",
+      "Vestidos desde $12.000.",
+      "Polleras desde $10.000.",
       "Miércoles, viernes y sábados: 3 cuotas sin interés a precio de efectivo.",
       "Prendas desde $10.000."
-    ],
+    ,
     "logo": "assets/logo_lunea_correcto.jpg"
   },
   {
