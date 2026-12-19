@@ -627,10 +627,13 @@ window.BUSINESSES = [
     "address": "Belgrano esquina Sarmiento",
     "phone": "2926-500643",
     "offers": [
-      "Hasta 50% de descuento en productos seleccionados de perfumería; 3 cuotas sin interés en Lidherma.",
-      "10% de descuento en perfumes martes, jueves y sábados.",
-      "Descuentos en nebulizadores, balanzas y oxímetros; 30% de descuento en lentes con graduación."
-    ],
+      "Hasta 50% de descuento en productos seleccionados de perfumería.",
+      "4 cuotas sin interés en productos Lidherma y 25% de descuento en efectivo.",
+      "Martes, jueves y sábados: 10% de descuento en perfumes.",
+      "30% de descuento en lentes para leer.",
+      "Descuentos especiales en balanzas, tensiómetros y oxímetros.",
+      "Todos los días 15 de cada mes: 15% de descuento."
+    ,
     "logo": "assets/logo_original_farmacia_schuvab.jpeg"
   },
   {
@@ -651,12 +654,11 @@ window.BUSINESSES = [
     "address": "Av. San Martín 218",
     "phone": "2926-409706",
     "offers": [
-      "Hasta 50% de descuento en productos seleccionados de perfumería.",
-      "3 cuotas sin interés en LIDHERMA.",
-      "10% de descuento en perfumes los martes, jueves y sábados.",
-      "Descuentos en nebulizadores, balanzas y oxímetros.",
-      "30% de descuento en lentes con graduación."
-    ],
+      "30% de descuento en productos Lidherma.",
+      "10% de descuento en perfumes.",
+      "Promociones de Más Farmacias con hasta 50% de descuento.",
+      "Marroquinería especial para regalar en estas fiestas."
+    ,
     "logo": "assets/logo_original_farmacia_g_mez.jpeg"
   },
   {
@@ -666,9 +668,12 @@ window.BUSINESSES = [
     "phone": "2926-500905",
     "offers": [
       "Hasta 50% de descuento en Eucerin, ISDIN, Vichy y La Roche-Posay.",
-      "Hasta 40% de descuento en Dermaglós y Caviahue; preparados especiales.",
-      "Envíos sin cargo; hasta 4 cuotas sin interés Banco Provincia jueves y viernes; aceptamos todos los bonos de descuento."
-    ],
+      "Hasta 40% de descuento en Dermaglós y Caviahue.",
+      "Preparados especiales.",
+      "Envíos sin cargo.",
+      "6 cuotas sin interés con Banco Provincia y 35% de ahorro.",
+      "Aceptamos todos los bonos de descuento."
+    ,
     "logo": "assets/logo_original_farmacia_fonzo.jpeg"
   },
   {
