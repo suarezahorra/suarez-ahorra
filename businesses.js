@@ -327,8 +327,11 @@ window.BUSINESSES = [
     "offers": [
       "Prendas distintas siempre.",
       "Marcas de diseño en Suárez: Levi's, LaMode, Pato Pampa, La Cofradía, Tucci y Doll Store.",
-      "Consultá por descuentos y promociones bancarias.",
-      "Canastos de oportunidades increíbles todos los días."
+      "Banco Provincia: 25% de descuento y 6 cuotas con Visa y Mastercard bancarias.",
+      "3 cuotas sin interés.",
+      "Banco Nación: 30% de descuento y hasta 12 cuotas.",
+      "ELEBAR: 25% de descuento.",
+      "COOPERPLUS: 15% de descuento."
     ],
     "logo": "assets/logo_original_lola_narsh.jpeg"
   },
@@ -351,8 +354,11 @@ window.BUSINESSES = [
     "offers": [
       "El local de hombres más esperado en Suárez.",
       "Nuestras marcas: Levi's, Pato Pampa y Elepants.",
-      "Jeans con el mejor calce y camisas de la mejor calidad.",
-      "Discontinuos a precios increíbles. Consultá por descuentos y promociones bancarias."
+      "Banco Provincia: 25% de descuento y 6 cuotas con Visa y Mastercard bancarias.",
+      "3 cuotas sin interés.",
+      "Banco Nación: 30% de descuento y hasta 12 cuotas.",
+      "ELEBAR: 25% de descuento.",
+      "COOPERPLUS: 15% de descuento."
     ],
     "logo": "assets/logo_con_h_correcto.jpg"
   },
