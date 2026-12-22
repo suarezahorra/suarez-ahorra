@@ -46,25 +46,45 @@ function mapCandidateMatches(raw,matchAddr,addrType,score){
 async function geocodeBusiness(i,b){
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717'))return {lat:-37.488414343261,lon:-61.925782119008};
  const cacheKey='sa-map-geocode-v19-'+i;
- try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon)&&c.lat>=-37.75&&c.lat<=-37.15&&c.lon>=-62.45&&c.lon<=-61.35)return c;}}catch(e){}
+ try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
  const rawAddress=String(b.address||'').split(';')[0].trim();
- if(!hasMapAddress(rawAddress))throw Error('No tiene una dirección de calle y altura o esquina verificable.');
- if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
- const locality=/santa trinidad/i.test(rawAddress)?'Santa Trinidad, Coronel Suárez':/san jos[eé]/i.test(rawAddress)?'Pueblo San José, Coronel Suárez':/santa mar[ií]a/i.test(rawAddress)?'Pueblo Santa María, Coronel Suárez':'Coronel Suárez';
+ if(!rawAddress||/^coronel su[aá]rez$/i.test(rawAddress))throw Error('La dirección no indica una calle y altura.');
+ 
+ const locality=/santa trinidad/i.test(rawAddress)?'Santa Trinidad, Coronel Suárez':'Coronel Suárez';
  const expandedAddress=rawAddress.replace(/^R\.\s*Argentina\b/i,'República Argentina');
- const variants=[expandedAddress.replace(/\s+esquina\s+/ig,' & '),expandedAddress.replace(/\s+esquina\s+/ig,' y '),expandedAddress.replace(/\s+y\s+/ig,' & '),expandedAddress].map(x=>x.trim()).filter((x,n,a)=>x&&a.indexOf(x)===n);
- let coords=null,lastError='No se encontró una coincidencia exacta para la dirección';
+ const variants=[
+  expandedAddress.replace(/\s+esquina\s+/ig,' & '),
+  expandedAddress.replace(/\s+esquina\s+/ig,' y '),
+  expandedAddress.replace(/\s+y\s+/ig,' & '),
+  expandedAddress
+ ].map(x=>x.trim()).filter((x,n,a)=>x&&a.indexOf(x)===n);
+ let coords=null,lastError='No se encontró una dirección suficientemente precisa';
+ // ArcGIS: probar primero la dirección original y sus variantes con localidad explícita.
+ if(ARCGIS_API_KEY){
  for(const q of variants){
   const address=q+', '+locality+', Partido de Coronel Suárez, Buenos Aires, Argentina';
   const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'10',forStorage:'false',countryCode:'ARG'});
-  const data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),15000);
+  let data;try{data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),15000);}catch(e){lastError='ArcGIS no respondió';continue;}
+  if(data.error){lastError=data.error.message||lastError;continue;}
   if(data.error){lastError=data.error.message||lastError;continue;}
   const candidates=(data.candidates||[]).filter(x=>x.location&&Number.isFinite(Number(x.location.y))&&Number.isFinite(Number(x.location.x)));
   const c=candidates.find(x=>mapCandidateMatches(rawAddress,x.address||x.attributes?.Match_addr,x.attributes?.Addr_type,Number(x.score)||0));
-  if(!c){lastError='El resultado no coincide con la calle y altura indicadas';continue;}
+  if(!c){lastError='ArcGIS no encontró una coincidencia precisa';continue;}
   const found={lat:Number(c.location.y),lon:Number(c.location.x)};
   if(found.lat>=-37.75&&found.lat<=-37.15&&found.lon>=-62.45&&found.lon<=-61.35){coords=found;break;}
-  lastError='La ubicación encontrada está fuera del área de Coronel Suárez';
+  lastError='ArcGIS devolvió una ubicación fuera del área local';
+ }
+ }
+ // Respaldo con OpenStreetMap/Nominatim, acotado al partido y validado contra calle/altura.
+ if(!coords){
+  for(const q of variants){
+   const params=new URLSearchParams({format:'jsonv2',q:q+', '+locality+', Buenos Aires, Argentina',countrycodes:'ar',limit:'3',addressdetails:'1',viewbox:'-62.45,-37.15,-61.35,-37.75',bounded:'1'});
+   try{
+    const res=await fetchMapJson('https://nominatim.openstreetmap.org/search?'+params.toString(),12000);
+    const match=(Array.isArray(res)?res:[]).find(x=>{if(!x.lat||!x.lon||Number(x.lat)<-37.75||Number(x.lat)>-37.15||Number(x.lon)<-62.45||Number(x.lon)>-61.35)return false;const a=x.address||{};const road=norm([a.road,a.pedestrian,a.footway,a.residential].filter(Boolean).join(' '));const num=String(a.house_number||'').match(/\\d+/)?.[0]||'';const p=mapAddressParts(rawAddress);if(p.num&&num!==p.num)return false;if(p.streets[0]?.length&&!p.streets[0].some(t=>road.includes(t)))return false;return true;});
+    if(match){coords={lat:Number(match.lat),lon:Number(match.lon)};break;}
+   }catch(e){lastError='No respondió el servicio alternativo de mapas';}
+  }
  }
  if(!coords)throw Error(lastError);
  localStorage.setItem(cacheKey,JSON.stringify(coords));
