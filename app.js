@@ -39,13 +39,13 @@ function mapCandidateMatches(raw,matchAddr,addrType,score){
  }
  if(p.intersection){
   if(addrType!=='StreetInt')return false;
-  return p.streets.length>=2&&p.streets.every(side=>side.length>0&&side.some(t=>m.includes(t)));
+  return p.streets.length>=2&&p.streets[0].some(a=>m.includes(a))&&p.streets[1].some(b=>m.includes(b));
  }
  return false;
 }
 async function geocodeBusiness(i,b){
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717'))return {lat:-37.488414343261,lon:-61.925782119008};
- const cacheKey='sa-map-geocode-v22-'+i;
+ const cacheKey='sa-map-geocode-v19-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon)&&c.lat>=-37.75&&c.lat<=-37.15&&c.lon>=-62.45&&c.lon<=-61.35)return c;}}catch(e){}
  const rawAddress=String(b.address||'').split(';')[0].trim();
  if(!hasMapAddress(rawAddress))throw Error('No tiene una dirección de calle y altura o esquina verificable.');
