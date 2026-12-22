@@ -12,33 +12,43 @@ function initLeafletMap(){if(leafletMap||!window.L)return;leafletMap=L.map('inte
 async function fetchMapJson(url,timeoutMs=12000){const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeoutMs);try{const res=await fetch(url,{signal:controller.signal,headers:{'Accept':'application/json'}});if(!res.ok)throw Error('HTTP '+res.status);return await res.json()}finally{clearTimeout(timer)}}
 const ARCGIS_API_KEY = String(window.SA_ARCGIS_API_KEY || "");
 async function geocodeBusiness(i,b){
- // Coordenada verificada manualmente y confirmada por el usuario.
- if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717')){
-  return {lat:-37.488414343261,lon:-61.925782119008};
- }
- const cacheKey='sa-map-geocode-v14-'+i;
+ if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717'))return {lat:-37.488414343261,lon:-61.925782119008};
+ const cacheKey='sa-map-geocode-v15-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
- if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
  const rawAddress=String(b.address||'').split(';')[0].trim();
- // Las intersecciones se prueban en formatos alternativos; no se alteran los nombres de calles en direcciones comunes.
+ if(!rawAddress||/^coronel su[aá]rez$/i.test(rawAddress))throw Error('La dirección no indica una calle y altura.');
+ if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
+ const locality=/santa trinidad/i.test(rawAddress)?'Santa Trinidad, Coronel Suárez':'Coronel Suárez';
  const variants=[
   rawAddress.replace(/\s+esquina\s+/ig,' & '),
   rawAddress.replace(/\s+esquina\s+/ig,' y '),
   rawAddress.replace(/\s+y\s+/ig,' & '),
   rawAddress
  ].map(x=>x.trim()).filter((x,n,a)=>x&&a.indexOf(x)===n);
- let coords=null,lastError='No hay una coincidencia suficientemente precisa';
+ let coords=null,lastError='No se encontró una dirección suficientemente precisa';
+ // ArcGIS: probar primero la dirección original y sus variantes con localidad explícita.
  for(const q of variants){
-  const address=q+', Coronel Suárez, Buenos Aires, Argentina';
-  const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'10',forStorage:'false',countryCode:'ARG',interpolatePointAddress:'true'});
+  const address=q+', '+locality+', Partido de Coronel Suárez, Buenos Aires, Argentina';
+  const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'10',forStorage:'false',countryCode:'ARG'});
   const data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),15000);
-  if(data.error){lastError=data.error.message||'ArcGIS no autorizó la consulta';continue;}
+  if(data.error){lastError=data.error.message||lastError;continue;}
   const candidates=(data.candidates||[]).filter(x=>x.location&&Number.isFinite(Number(x.location.y))&&Number.isFinite(Number(x.location.x)));
   const c=candidates.find(x=>Number(x.score)>=70&&['PointAddress','SubAddress','StreetAddress','StreetInt','StreetName','StreetMidBlock','StreetBetween','PointAddressInt'].includes(String(x.attributes?.Addr_type||'')));
-  if(!c){lastError='No se encontró una dirección o intersección suficientemente precisa';continue;}
+  if(!c){lastError='ArcGIS no encontró una coincidencia precisa';continue;}
   const found={lat:Number(c.location.y),lon:Number(c.location.x)};
-  if(found.lat<-37.75||found.lat>-37.15||found.lon<-62.45||found.lon>-61.35){lastError='La ubicación encontrada está fuera de la zona de Coronel Suárez';continue;}
-  coords=found;break;
+  if(found.lat>=-37.75&&found.lat<=-37.15&&found.lon>=-62.45&&found.lon<=-61.35){coords=found;break;}
+  lastError='ArcGIS devolvió una ubicación fuera del área local';
+ }
+ // Respaldo con OpenStreetMap/Nominatim, acotado geográficamente para evitar falsos positivos.
+ if(!coords){
+  for(const q of variants){
+   const params=new URLSearchParams({format:'jsonv2',q:q+', '+locality+', Buenos Aires, Argentina',countrycodes:'ar',limit:'3',addressdetails:'1',viewbox:'-62.45,-37.15,-61.35,-37.75',bounded:'1'});
+   try{
+    const res=await fetchMapJson('https://nominatim.openstreetmap.org/search?'+params.toString(),12000);
+    const match=(Array.isArray(res)?res:[]).find(x=>x.lat&&x.lon&&Number(x.lat)>=-37.75&&Number(x.lat)<=-37.15&&Number(x.lon)>=-62.45&&Number(x.lon)<=-61.35);
+    if(match){coords={lat:Number(match.lat),lon:Number(match.lon)};break;}
+   }catch(e){lastError='No respondió el servicio alternativo de mapas';}
+  }
  }
  if(!coords)throw Error(lastError);
  localStorage.setItem(cacheKey,JSON.stringify(coords));
