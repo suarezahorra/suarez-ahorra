@@ -100,7 +100,7 @@ window.BUSINESSES = [
     "logo": "assets/logo_original_lo_de_mart_n.jpeg",
     "name": "Lo de Martín",
     "category": "Alimentos y Bebidas",
-    "address": "R. Argentina 1244",
+    "address": "República Argentina 1244",
     "phone": "2926478218",
     "offers": [
       "3 kg de pata muslo $14.000; 2 kg de milanesas de carne o pollo $22.500; 2 kg de chorizos $19.500.",
@@ -941,7 +941,7 @@ window.BUSINESSES = [
   {
     "name": "La Cucha",
     "category": "Mascotas",
-    "address": "Coronel Suárez",
+    "address": "",
     "phone": "1165088575",
     "offers": [
       "Alimentos para mascotas: Voraz, Kongo, Kongo Gold, Old Prince, Fawna, Carnix y Sabrositos.",
@@ -987,7 +987,7 @@ window.BUSINESSES = [
   {
     "name": "Tato Rotisería y Anexos",
     "category": "Restaurantes, Bares, Rotiserías y Heladerías",
-    "address": "R. Argentina 1290",
+    "address": "República Argentina 1290",
     "phone": "2926-400755",
     "offers": [
       "Consultá el menú diario de cocina casera.",
