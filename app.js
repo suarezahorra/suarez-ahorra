@@ -30,8 +30,6 @@ function mapAddressParts(raw){
 function mapCandidateMatches(raw,matchAddr,addrType,score){
  const p=mapAddressParts(raw), m=norm(matchAddr||'');
  if(!m||score<85)return false;
- // La consulta ya está acotada a Coronel Suárez; la coordenada también se valida
- // dentro del área local más abajo. ArcGIS a veces omite la localidad en Match_addr.
  if(p.num){
   if(!m.split(/\s+/).includes(p.num))return false;
   const core=p.streets[0]||[];
@@ -45,50 +43,33 @@ function mapCandidateMatches(raw,matchAddr,addrType,score){
 }
 async function geocodeBusiness(i,b){
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717'))return {lat:-37.488414343261,lon:-61.925782119008};
- const cacheKey='sa-map-geocode-v18-'+i;
- try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon))return c;}}catch(e){}
+ const cacheKey='sa-map-geocode-v19-'+i;
+ try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon)&&c.lat>=-37.75&&c.lat<=-37.15&&c.lon>=-62.45&&c.lon<=-61.35)return c;}}catch(e){}
  const rawAddress=String(b.address||'').split(';')[0].trim();
- if(!rawAddress||/^coronel su[aá]rez$/i.test(rawAddress))throw Error('La dirección no indica una calle y altura.');
+ if(!hasMapAddress(rawAddress))throw Error('No tiene una dirección de calle y altura o esquina verificable.');
  if(!ARCGIS_API_KEY)throw Error('Falta configurar la clave de ArcGIS.');
- const locality=/santa trinidad/i.test(rawAddress)?'Santa Trinidad, Coronel Suárez':'Coronel Suárez';
+ const locality=/santa trinidad/i.test(rawAddress)?'Santa Trinidad, Coronel Suárez':/san jos[eé]/i.test(rawAddress)?'Pueblo San José, Coronel Suárez':/santa mar[ií]a/i.test(rawAddress)?'Pueblo Santa María, Coronel Suárez':'Coronel Suárez';
  const expandedAddress=rawAddress.replace(/^R\.\s*Argentina\b/i,'República Argentina');
- const variants=[
-  expandedAddress.replace(/\s+esquina\s+/ig,' & '),
-  expandedAddress.replace(/\s+esquina\s+/ig,' y '),
-  expandedAddress.replace(/\s+y\s+/ig,' & '),
-  expandedAddress
- ].map(x=>x.trim()).filter((x,n,a)=>x&&a.indexOf(x)===n);
- let coords=null,lastError='No se encontró una dirección suficientemente precisa';
- // ArcGIS: probar primero la dirección original y sus variantes con localidad explícita.
+ const variants=[expandedAddress.replace(/\s+esquina\s+/ig,' & '),expandedAddress.replace(/\s+esquina\s+/ig,' y '),expandedAddress.replace(/\s+y\s+/ig,' & '),expandedAddress].map(x=>x.trim()).filter((x,n,a)=>x&&a.indexOf(x)===n);
+ let coords=null,lastError='No se encontró una coincidencia exacta para la dirección';
  for(const q of variants){
   const address=q+', '+locality+', Partido de Coronel Suárez, Buenos Aires, Argentina';
   const params=new URLSearchParams({SingleLine:address,f:'json',token:ARCGIS_API_KEY,outFields:'Match_addr,Addr_type',maxLocations:'10',forStorage:'false',countryCode:'ARG'});
   const data=await fetchMapJson('https://geocode-api.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?'+params.toString(),15000);
   if(data.error){lastError=data.error.message||lastError;continue;}
   const candidates=(data.candidates||[]).filter(x=>x.location&&Number.isFinite(Number(x.location.y))&&Number.isFinite(Number(x.location.x)));
-  const c=candidates.find(x=>Number(x.score)>=70&&['PointAddress','SubAddress','StreetAddress','StreetInt','StreetName','StreetMidBlock','StreetBetween','PointAddressInt'].includes(String(x.attributes?.Addr_type||'')));
-  if(!c){lastError='ArcGIS no encontró una coincidencia precisa';continue;}
+  const c=candidates.find(x=>mapCandidateMatches(rawAddress,x.address||x.attributes?.Match_addr,x.attributes?.Addr_type,Number(x.score)||0));
+  if(!c){lastError='El resultado no coincide con la calle y altura indicadas';continue;}
   const found={lat:Number(c.location.y),lon:Number(c.location.x)};
   if(found.lat>=-37.75&&found.lat<=-37.15&&found.lon>=-62.45&&found.lon<=-61.35){coords=found;break;}
-  lastError='ArcGIS devolvió una ubicación fuera del área local';
- }
- // Respaldo con OpenStreetMap/Nominatim, acotado geográficamente para evitar falsos positivos.
- if(!coords){
-  for(const q of variants){
-   const params=new URLSearchParams({format:'jsonv2',q:q+', '+locality+', Buenos Aires, Argentina',countrycodes:'ar',limit:'3',addressdetails:'1',viewbox:'-62.45,-37.15,-61.35,-37.75',bounded:'1'});
-   try{
-    const res=await fetchMapJson('https://nominatim.openstreetmap.org/search?'+params.toString(),12000);
-    const match=(Array.isArray(res)?res:[]).find(x=>x.lat&&x.lon&&Number(x.lat)>=-37.75&&Number(x.lat)<=-37.15&&Number(x.lon)>=-62.45&&Number(x.lon)<=-61.35);
-    if(match){coords={lat:Number(match.lat),lon:Number(match.lon)};break;}
-   }catch(e){lastError='No respondió el servicio alternativo de mapas';}
-  }
+  lastError='La ubicación encontrada está fuera del área de Coronel Suárez';
  }
  if(!coords)throw Error(lastError);
  localStorage.setItem(cacheKey,JSON.stringify(coords));
  return coords;
 }
 function mapPopup(b){const phone=String(b.phone||'').split('/')[0].split(';')[0].trim();return '<div class="map-popup">'+(b.logo?'<img src="'+esc(b.logo)+'" alt="" style="width:58px;height:58px;object-fit:contain;float:left;margin:0 9px 5px 0">':'')+'<strong>'+esc(b.name)+'</strong><br><small>'+esc(b.category)+'</small><br>'+esc(b.address)+(b.phone?'<br>'+esc(b.phone):'')+(phone?'<br><a href="tel:'+phone.replace(/[^\\d+]/g,'')+'">Llamar</a><br><a href="https://wa.me/54'+phone.replace(/[^\\d]/g,'')+'" target="_blank" rel="noreferrer">WhatsApp</a>':'')+'<br><a href="'+googleDirectionsUrl(b.name,b.address)+'" target="_blank" rel="noreferrer">Cómo llegar ↗</a></div>';}
-async function loadAllMapMarkers(){if(mapLoading)return;initLeafletMap();if(!leafletMap||!mapMarkerLayer){$('#mapStatus').textContent='No se pudo cargar el mapa. Revisá tu conexión.';return;}mapLoading=true;const list=mapBusinessOptions('');let ok=0,fail=0;const failedBusinesses=[];$('#mapStatus').textContent='Ubicando comercios en el mapa…';for(let n=0;n<list.length;n++){const {b,i}=list[n];if(mapMarkers.has(i)){ok++;continue;}try{const c=await geocodeBusiness(i,b);const marker=L.marker([c.lat,c.lon],{businessIndex:i}).bindPopup(mapPopup(b));mapMarkers.set(i,{marker,category:b.category});ok++;}catch(e){fail++;failedBusinesses.push(b.name+' — '+b.address+' ('+(e&&e.message?e.message:'error')+')');}if(n%3===2||n===list.length-1)$('#mapStatus').textContent='Ubicando comercios… '+(n+1)+' de '+list.length+' ('+ok+' ubicados)';await new Promise(resolve=>setTimeout(resolve,1100));}mapLoading=false;mapLoaded=true;renderMap();const selected=$('#mapCategory').value;mapMarkers.forEach(item=>{if(!selected||item.category===selected)item.marker.addTo(mapMarkerLayer);else mapMarkerLayer.removeLayer(item.marker);});if(mapMarkerLayer.getLayers().length){const bounds=L.latLngBounds(mapMarkerLayer.getLayers().map(m=>m.getLatLng()));leafletMap.fitBounds(bounds.pad(0.12));}$('#mapStatus').textContent=ok+' comercios ubicados en el mapa · '+fail+' direcciones no pudieron localizarse.';const failedBox=$('#mapFailedList');if(failedBox)failedBox.textContent=fail?'COMERCIOS PENDIENTES:\n'+failedBusinesses.join('\n'):'No quedaron direcciones pendientes.';setTimeout(()=>leafletMap.invalidateSize(),200);}
+async function loadAllMapMarkers(){if(mapLoading)return;initLeafletMap();if(!leafletMap||!mapMarkerLayer){$('#mapStatus').textContent='No se pudo cargar el mapa. Revisá tu conexión.';return;}mapLoading=true;const list=mapBusinessOptions('');let ok=0,fail=0;const failedBusinesses=[];$('#mapStatus').textContent='Ubicando comercios en el mapa…';for(let n=0;n<list.length;n++){const {b,i}=list[n];if(mapMarkers.has(i)){ok++;continue;}try{const c=await geocodeBusiness(i,b);const marker=L.marker([c.lat,c.lon],{businessIndex:i}).bindPopup(mapPopup(b));mapMarkers.set(i,{marker,category:b.category});ok++;}catch(e){fail++;failedBusinesses.push(b.name+' — '+b.address+' ('+(e&&e.message?e.message:'error')+')');}if(n%3===2||n===list.length-1)$('#mapStatus').textContent='Ubicando comercios… '+(n+1)+' de '+list.length+' ('+ok+' ubicados)';await new Promise(resolve=>setTimeout(resolve,650));}mapLoading=false;mapLoaded=true;renderMap();const selected=$('#mapCategory').value;mapMarkers.forEach(item=>{if(!selected||item.category===selected)item.marker.addTo(mapMarkerLayer);else mapMarkerLayer.removeLayer(item.marker);});if(mapMarkerLayer.getLayers().length){const bounds=L.latLngBounds(mapMarkerLayer.getLayers().map(m=>m.getLatLng()));leafletMap.fitBounds(bounds.pad(0.12));}$('#mapStatus').textContent=ok+' comercios ubicados en el mapa · '+fail+' direcciones no pudieron localizarse.';const failedBox=$('#mapFailedList');if(failedBox)failedBox.textContent=fail?'COMERCIOS PENDIENTES:\n'+failedBusinesses.join('\n'):'No quedaron direcciones pendientes.';setTimeout(()=>leafletMap.invalidateSize(),200);}
 async function locateSelectedBusiness(){const selected=$('#mapBusiness').value;if(!selected){$('#mapStatus').textContent='Primero elegí un comercio de la lista.';return;}const i=Number(selected),b=businesses[i];if(!b||!hasMapAddress(b.address)){ $('#mapStatus').textContent='Elegí un comercio que tenga dirección precisa.';return;}initLeafletMap();if(!leafletMap||!mapMarkerLayer){$('#mapStatus').textContent='No se pudo cargar el mapa. Revisá tu conexión.';return;}let item=mapMarkers.get(i);if(item){leafletMap.setView(item.marker.getLatLng(),17);item.marker.openPopup();$('#mapStatus').textContent='Mostrando '+b.name+'.';return;}$('#mapStatus').textContent='Buscando '+b.name+' (máximo 8 segundos)…';const btn=$('#showMapBusiness');if(btn)btn.disabled=true;try{const c=await geocodeBusiness(i,b);const marker=L.marker([c.lat,c.lon],{businessIndex:i}).bindPopup(mapPopup(b));item={marker,category:b.category};mapMarkers.set(i,item);marker.addTo(mapMarkerLayer);leafletMap.setView([c.lat,c.lon],17);marker.openPopup();$('#mapStatus').textContent='Mostrando '+b.name+'.';setTimeout(()=>leafletMap.invalidateSize(),150);}catch(err){console.error('Error al ubicar comercio:',b.name,err);$('#mapStatus').textContent='No se pudo ubicar '+b.name+': '+(err&&err.message?err.message:'error inesperado')+'.';}finally{if(btn)btn.disabled=false;}}
 const PHONE_GROUPS=[
  {title:"Seguridad y Emergencias",items:[ ["Central de Emergencias","911"],["Policía","101"],["Bomberos Voluntarios","100"],["Defensa Civil","103"],["Comisaría 1.ª Coronel Suárez","2926422002"],["Comisaría de la Mujer","2926432197"]]},
