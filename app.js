@@ -29,23 +29,23 @@ function mapAddressParts(raw){
 }
 function mapCandidateMatches(raw,matchAddr,addrType,score){
  const p=mapAddressParts(raw), m=norm(matchAddr||'');
- if(!m||score<90)return false;
+ if(!m||score<85)return false;
  // La consulta ya está acotada a Coronel Suárez; la coordenada también se valida
  // dentro del área local más abajo. ArcGIS a veces omite la localidad en Match_addr.
  if(p.num){
   if(!m.split(/\s+/).includes(p.num))return false;
   const core=p.streets[0]||[];
-  return core.length>0&&core.every(t=>m.includes(t));
+  return core.length>0&&core.some(t=>m.includes(t));
  }
  if(p.intersection){
   if(addrType!=='StreetInt')return false;
-  return p.streets.length>=2&&p.streets.every(side=>side.length>0&&side.every(t=>m.includes(t)));
+  return p.streets.length>=2&&p.streets.every(side=>side.length>0&&side.some(t=>m.includes(t)));
  }
  return false;
 }
 async function geocodeBusiness(i,b){
  if(String(b.name||'').trim()==='La Popular' && String(b.address||'').includes('Av. Alemanes del Volga 2717'))return {lat:-37.488414343261,lon:-61.925782119008};
- const cacheKey='sa-map-geocode-v21-'+i;
+ const cacheKey='sa-map-geocode-v22-'+i;
  try{const saved=localStorage.getItem(cacheKey);if(saved){const c=JSON.parse(saved);if(Number.isFinite(c.lat)&&Number.isFinite(c.lon)&&c.lat>=-37.75&&c.lat<=-37.15&&c.lon>=-62.45&&c.lon<=-61.35)return c;}}catch(e){}
  const rawAddress=String(b.address||'').split(';')[0].trim();
  if(!hasMapAddress(rawAddress))throw Error('No tiene una dirección de calle y altura o esquina verificable.');
