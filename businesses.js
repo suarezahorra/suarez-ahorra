@@ -1491,4 +1491,19 @@ window.BUSINESSES = [
       "Chapas personalizadas; chapas retro: autos, deportes, motos y almacén."
     ]
   }
+  {
+    "name": "Belu con Essen",
+    "category": "Hogar",
+    "address": "",
+    "phone": "2926-403073",
+    "offers": [
+      "Cocinar hace bien. Equipá tu cocina con Essen.",
+      "Demostradora Plata. Asesoramiento personalizado.",
+      "Plan canje entregando tu pieza usada.",
+      "Financiación en cuotas sin interés y todos los medios de pago.",
+      "Envíos gratis. Instagram: @beluconessen2023."
+    ],
+    "logo": "assets/logo_belu_con_essen.jpg",
+    "instagram": "https://www.instagram.com/beluconessen2023/"
+  },
 ];
