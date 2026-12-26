@@ -1514,7 +1514,7 @@ window.BUSINESSES = [
       "Financiación en cuotas sin interés y todos los medios de pago.",
       "Envíos gratis. Instagram: @beluconessen2023."
     ],
-    "logo": "assets/logo_belu_con_essen_correcto.webp",
+    "logo": "assets/logo_belu_con_essen_20261226.webp",
     "instagram": "https://www.instagram.com/beluconessen2023/"
   },
   {
@@ -1543,7 +1543,7 @@ window.BUSINESSES = [
       "Envíos sin cargo.",
       "Los mejores precios del mercado para particulares en productos de salón de primeras marcas."
     ],
-    "logo": "assets/logo_vida_beauty.webp"
+    "logo": "assets/logo_vida_beauty_20261226.webp"
   },
   {
     "name": "Claudio Fogel Pintor",
@@ -1557,6 +1557,6 @@ window.BUSINESSES = [
       "Presupuestos sin cargo.",
       "Trabajos garantizados."
     ],
-    "logo": "assets/logo_claudio_fogel.webp"
+    "logo": "assets/logo_claudio_fogel_20261226.webp"
   }
 ];
