@@ -1514,7 +1514,7 @@ window.BUSINESSES = [
       "Financiación en cuotas sin interés y todos los medios de pago.",
       "Envíos gratis. Instagram: @beluconessen2023."
     ],
-    "logo": "assets/logo_belu_con_essen_correcto.jpg",
+    "logo": "assets/logo_belu_con_essen_correcto.webp",
     "instagram": "https://www.instagram.com/beluconessen2023/"
   },
   {
