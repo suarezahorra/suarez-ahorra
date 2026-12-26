@@ -1517,4 +1517,20 @@ window.BUSINESSES = [
     "logo": "assets/logo_belu_con_essen.jpg",
     "instagram": "https://www.instagram.com/beluconessen2023/"
   },
+  {
+    "name": "Reina Mia",
+    "category": "Regalerías y Decoración",
+    "address": "",
+    "phone": "2926-403073",
+    "offers": [
+      "Un espacio para los amantes de lo artesanal.",
+      "Tejidos a medida.",
+      "Deco Hogar.",
+      "Amigurumis.",
+      "100% artesanal.",
+      "100% amor."
+    ],
+    "logo": "assets/logo_reina_mia.webp",
+    "instagram": "https://www.instagram.com/reina_mia_accesorios/"
+  },
 ];
