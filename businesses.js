@@ -884,12 +884,23 @@ window.BUSINESSES = [
     "address": "Av. Conturbi esquina Belgrano",
     "phone": "2926-417627",
     "offers": [
-        "Recibimos gran variedad de juguetes para Papá Noel.",
-        "Todo el cotillón para decorar en estas fiestas.",
-        "Del 19 al 23: promoción Banco Provincia, 25% de descuento hasta en 6 cuotas.",
-        "De lunes a viernes: 20% de reintegro con Cuenta DNI."
-      ],
+      "Todo el cotillón para decorar en estas fiestas.",
+      "De lunes a viernes: 20% de reintegro con Cuenta DNI."
+    ],
     "logo": "assets/logo_la_esquina.png"
+  },
+  {
+    "name": "Siete Seis POP",
+    "category": "Librerías, Jugueterías y Cotillón",
+    "address": "",
+    "phone": "11-6765-9077",
+    "offers": [
+      "Autos a escala y coleccionables.",
+      "Showroom en Coronel Suárez. ¡Pedinos el catálogo!",
+      "Tenemos más de 500 modelos disponibles.",
+      "Hacemos envíos."
+    ],
+    "logo": "assets/logo_siete_seis_pop.svg"
   },
   {
     "name": "Pastelito",
@@ -1490,7 +1501,7 @@ window.BUSINESSES = [
       "Diseño, estilo y actitud.",
       "Chapas personalizadas; chapas retro: autos, deportes, motos y almacén."
     ]
-  }
+  },
   {
     "name": "Belu con Essen",
     "category": "Hogar",
