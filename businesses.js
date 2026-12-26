@@ -1543,7 +1543,7 @@ window.BUSINESSES = [
       "Envíos sin cargo.",
       "Los mejores precios del mercado para particulares en productos de salón de primeras marcas."
     ],
-    "logo": "assets/logo_vida_beauty_20261226.webp"
+    "logo": "assets/logo_vida_beauty_20261226.webp?v=20261227"
   },
   {
     "name": "Claudio Fogel Pintor",
@@ -1557,6 +1557,6 @@ window.BUSINESSES = [
       "Presupuestos sin cargo.",
       "Trabajos garantizados."
     ],
-    "logo": "assets/logo_claudio_fogel_20261226.webp"
+    "logo": "assets/logo_claudio_fogel_20261226.webp?v=20261227"
   }
 ];
