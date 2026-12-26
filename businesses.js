@@ -885,9 +885,7 @@ window.BUSINESSES = [
     "phone": "2926-417627",
     "offers": [
       "Todo el cotillón para decorar en estas fiestas.",
-      "De lunes a viernes: 20% de reintegro con Cuenta DNI.",
-      "Si tu compra supera los $5.000: 10% de descuento en efectivo o transferencia.",
-      "3 cuotas sin interés con tarjetas de crédito bancarias, Elebar y Favacard."
+      "De lunes a viernes: 20% de reintegro con Cuenta DNI."
     ],
     "logo": "assets/logo_la_esquina.png"
   },
@@ -1516,7 +1514,7 @@ window.BUSINESSES = [
       "Financiación en cuotas sin interés y todos los medios de pago.",
       "Envíos gratis. Instagram: @beluconessen2023."
     ],
-    "logo": "assets/logo_belu_con_essen.jpg",
+    "logo": "assets/logo_belu_con_essen_correcto.jpg",
     "instagram": "https://www.instagram.com/beluconessen2023/"
   },
   {
@@ -1546,5 +1544,19 @@ window.BUSINESSES = [
       "Los mejores precios del mercado para particulares en productos de salón de primeras marcas."
     ],
     "logo": "assets/logo_vida_beauty.webp"
+  },
+  {
+    "name": "Claudio Fogel Pintor",
+    "category": "Oficios",
+    "address": "",
+    "phone": "2926-467534",
+    "offers": [
+      "Pintor de obra y hogar, interior y exterior.",
+      "Frentes e impermeabilización.",
+      "Enduido y reparación de humedad.",
+      "Presupuestos sin cargo.",
+      "Trabajos garantizados."
+    ],
+    "logo": "assets/logo_claudio_fogel.webp"
   }
 ];
